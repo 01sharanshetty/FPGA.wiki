@@ -3,8 +3,8 @@
 
 | Serial Number | Device Name |
 | ------------  | ----------- |
-| 1. | |
-| 2. | |
+| 1. | XC6SLX4|
+| 2. | XC6SLX9|
 | 3. | XC6SLX16 |
 | 4. | XC6SLX25 |
 | 5. | XC6SLX25T|
