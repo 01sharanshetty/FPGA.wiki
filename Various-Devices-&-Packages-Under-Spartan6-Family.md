@@ -152,7 +152,7 @@ Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperat
 
 **Power Consumption:** The XC6SLX150 FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
 
-
+## 11. XC6SLX150T
 
 
 
