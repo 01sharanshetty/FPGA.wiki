@@ -62,12 +62,34 @@ Configuration: The XC6SLX25 FPGA can be configured using a variety of methods, i
 
 Power Consumption: The XC6SLX25 FPGA has a typical power consumption of 1.3 W at 100 MHz.
 
+
+
+
 Package: The XC6SLX25 FPGA is available in a variety of different packages, including the FG256 and CSG225 packages.
 |Packages|
 |--------|
 |CSG324|
 |FGG484|
 |FTG256|
+
+## 7. XC6SLX45T
+
+The XC6SLX45T is a field-programmable gate array (FPGA) device manufactured by Xilinx. 
+
+Architecture: The XC6SLX45T is built on a 45nm CMOS process and uses a 6-input Look-Up Table (LUT) architecture. It also includes embedded block RAM and digital signal processing (DSP) blocks.
+
+Logic Cells: The XC6SLX45T has 43,661 logic cells, which can be used to implement a wide range of digital logic functions.
+Memory: This FPGA has a total of 1.3 Mb of internal memory, which includes 1.1 Mb of block RAM and 120 Kb of distributed RAM.
+
+I/O Pins: The XC6SLX45T has a total of 324 I/O pins, which can be configured for a variety of functions including single-ended and differential signaling.
+
+Clock Management: The device includes a variety of clock management features, including digital clock managers (DCMs) and phase-locked loops (PLLs), which can be used to generate and distribute clock signals throughout a design.
+
+Power Consumption: The XC6SLX45T has a typical power consumption of 2.2 W at a VCCINT voltage of 1.0 V and a VCCIO voltage of 2.5 V.
+
+Package: This FPGA is available in a variety of package options, including a 676-pin plastic ball grid array (PBGA) package.
+
+Overall, the XC6SLX45T is a versatile FPGA that can be used in a wide range of applications, including digital signal processing, high-speed communication, and general-purpose computing.
 
 
 
