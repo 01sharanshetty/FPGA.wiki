@@ -156,6 +156,21 @@ Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperat
 
 The XC6SLX150T is a member of the Xilinx Spartan-6 family of FPGAs, and it is the industrial temperature range version of the XC6SLX150 FPGA. Here are some details about the XC6SLX150T in Xilinx 14.7:
 
+**Logic Cells:** The XC6SLX150T FPGA has 147,443 logic cells, which are used for general-purpose logic functions.
+
+**Block RAM:** The XC6SLX150T FPGA contains 8.18 Mb of block RAM, which can be used for on-chip storage.
+
+**DSP Slices:** The XC6SLX150T FPGA contains 360 DSP slices, which are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
+
+**I/O Pins:** The XC6SLX150T FPGA has 622 I/O pins, which can be used for interfacing with external devices.
+
+**Clock Management:** The XC6SLX150T FPGA features a range of clock management resources, including PLLs and DCMs, which can be used to generate and distribute clocks within the FPGA.
+
+**Configuration:** The XC6SLX150T FPGA can be configured using a range of methods, including JTAG, SPI, and BPI flash.
+Operating Temperature: The XC6SLX150T FPGA is designed to operate over an industrial temperature range of -40°C to 100°C, making it suitable for use in harsh environments.
+
+**Power Consumption:** The XC6SLX150T FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
+
 
 
 ## Available Packages
