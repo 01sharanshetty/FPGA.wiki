@@ -137,20 +137,20 @@ Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide ran
 
 The XC6SLX150 is a member of the Xilinx Spartan-6 family of FPGAs. Here are some details about the XC6SLX150 in Xilinx 14.7:
 
-Logic Cells: The XC6SLX150 FPGA has 147,443 logic cells, which are used for general-purpose logic functions.
+**Logic Cells:** The XC6SLX150 FPGA has 147,443 logic cells, which are used for general-purpose logic functions.
 
-Block RAM: The XC6SLX150 FPGA contains 8.18 Mb of block RAM, which can be used for on-chip storage.
+**Block RAM:** The XC6SLX150 FPGA contains 8.18 Mb of block RAM, which can be used for on-chip storage.
 
-DSP Slices: The XC6SLX150 FPGA contains 360 DSP slices, which are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
+**DSP Slices:** The XC6SLX150 FPGA contains 360 DSP slices, which are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
 
-I/O Pins: The XC6SLX150 FPGA has 622 I/O pins, which can be used for interfacing with external devices.
+**I/O Pins:** The XC6SLX150 FPGA has 622 I/O pins, which can be used for interfacing with external devices.
 
-Clock Management: The XC6SLX150 FPGA features a range of clock management resources, including PLLs and DCMs, which can be used to generate and distribute clocks within the FPGA.
+**Clock Management:** The XC6SLX150 FPGA features a range of clock management resources, including PLLs and DCMs, which can be used to generate and distribute clocks within the FPGA.
 
-Configuration: The XC6SLX150 FPGA can be configured using a range of methods, including JTAG, SPI, and BPI flash.
+**Configuration:** The XC6SLX150 FPGA can be configured using a range of methods, including JTAG, SPI, and BPI flash.
 Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperature range of -40°C to 100°C, making it suitable for use in high-temperature environments.
 
-Power Consumption: The XC6SLX150 FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
+**Power Consumption:** The XC6SLX150 FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
 
 
 
