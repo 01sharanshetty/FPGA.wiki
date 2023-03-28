@@ -154,6 +154,8 @@ Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperat
 
 ## 11. XC6SLX150T
 
+The XC6SLX150T is a member of the Xilinx Spartan-6 family of FPGAs, and it is the industrial temperature range version of the XC6SLX150 FPGA. Here are some details about the XC6SLX150T in Xilinx 14.7:
+
 
 
 ## Available Packages
