@@ -135,6 +135,8 @@ Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide ran
 
 ## 10. XC6SLX150
 
+The XC6SLX150 is a member of the Xilinx Spartan-6 family of FPGAs. Here are some details about the XC6SLX150 in Xilinx 14.7:
+
 
 
 
