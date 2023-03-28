@@ -133,6 +133,8 @@ The XC6SLX75T is a field-programmable gate array (FPGA) device manufactured by X
 
 Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide range of applications, including digital signal processing, high-speed communication, and general-purpose computing. Its large number of logic cells, memory resources, and I/O pins make it well-suited for complex designs that require high-speed processing and data throughput.
 
+## 10. XC6SLX150
+
 
 
 
@@ -150,5 +152,7 @@ Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide ran
 | 7. | FGG676 |  |
 | 8. | FGG900 |  |
 | 9. |TQG144  |  |
+
+
 
 
