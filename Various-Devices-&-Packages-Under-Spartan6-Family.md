@@ -110,6 +110,21 @@ Package: The XC6SLX25 FPGA is available in a variety of different packages, incl
 |FGG484|
 |FTG256|
 
+## 5. XC6SLX25T
+The XC6SLX25T is a field-programmable gate array (FPGA) manufactured by Xilinx. It is part of the Spartan-6 family of FPGAs and is designed to provide high-performance logic solutions for a variety of applications.
+
+Here are some of the key features of the XC6SLX25T FPGA:
+* Logic Cells: 24,576
+* CLBs: 3,888
+* Block RAM: 576 KB
+* DSP Slices: 20
+* Maximum Distributed RAM: 1.7 Mb
+* Maximum User I/Os: 185
+
+The XC6SLX25T is a mid-range FPGA that offers a good balance between performance, power consumption, and cost. It can be used in a variety of applications, such as digital signal processing, video processing, industrial control, and communications.
+
+The "T" at the end of the device name indicates that it is a lead-free RoHS-compliant version of the FPGA.
+
 ## 7. XC6SLX45T
 
 The XC6SLX45T is a field-programmable gate array (FPGA) device manufactured by Xilinx. 
