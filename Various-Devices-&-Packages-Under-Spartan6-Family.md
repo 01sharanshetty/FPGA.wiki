@@ -77,7 +77,7 @@ Here are some details about the device:
 
 |Packages|
 |-------|
-|CSG324| 
+|[CSG324](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-csg324)| 
 |FTG256|
 |CSG225|
 |CPG196|
@@ -106,7 +106,7 @@ The XC6SLX25 is a Field Programmable Gate Array (FPGA) device from Xilinx's Spar
 Package: The XC6SLX25 FPGA is available in a variety of different packages, including the FG256 and CSG225 packages.
 |Packages|
 |--------|
-|CSG324|
+|[CSG324](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-csg324)|
 |FGG484|
 |FTG256|
 
