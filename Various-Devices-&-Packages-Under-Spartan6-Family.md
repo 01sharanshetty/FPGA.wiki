@@ -331,6 +331,29 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## 1. CPG196
   * The CPG196 package is another package option for the Xilinx Spartan-6 FPGA family.
 
+  * 196-pin ceramic quad flat pack (CQFP) package.
+
+  * Package dimensions of 28mm x 28mm.
+
+  * Supports up to 182 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
+
+  * Maximum of 65 user I/Os and 2 differential pairs for some Spartan-6 variants.
+
+  * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
+
+  * Suitable for applications where higher reliability or higher operating temperatures are required.
+
+  * Offers a more traditional packaging option compared to BGA packages.
+
+  * Can be easier to solder and assemble than BGA packages, but requires careful attention to thermal management during board layout and design.
+
+  * Overall, the CPG196 package offers a different set of trade-offs compared to the BGA packages like the FBG900. 
+
+  * It provides a more traditional packaging option with improved thermal performance, but with a lower maximum number of I/Os compared to some BGA 
+   packages.
+
+ * It is important to carefully consider the package requirements and design constraints when selecting an FPGA for a given application.
+
 ## 3. CSG324
   
   * This package has 324 pins arranged in a grid
