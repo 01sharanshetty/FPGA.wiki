@@ -245,32 +245,36 @@ Overall, the XC6SLX100 is a powerful and flexible FPGA that can be used in a wid
 
 
 
+
+
 ## 11. XC6SLX100T
 
 The XC6SLX100T is a field-programmable gate array (FPGA) from the Spartan-6 family of FPGAs developed by Xilinx. Here are some of its key details:
 
-Logic Cells: 101,261
+**Logic Cells:** There are 101,261 Logic Cells,they consist of a small number of configurable logic gates and flip-flops that can be combined in different ways to implement more complex logic functions. In the XC6SLX100T, each logic cell contains two 4-input look-up tables (LUTs) and two flip-flops.
 
-Block RAM: 4,860 Kb
+**Memory:** I t has 4,860 Kb. Block RAM in FPGAs is a type of on-chip memory that can be used to store data. BRAM is often used to implement data buffers, lookup tables, and other types of memory-based functionality in FPGA designs.
 
-DSP Slices: 180
+**DSP Slices:** There are 180 DSP Slices, that are specifically designed to perform digital signal processing tasks.
 
-Maximum User I/O: 316
+**Maximum User I/O:** XC6SLX100T has 316 Maximum User I/O buffers. The maximum user I/O in XC6SLX100T can be utilized for a variety of purposes such as connecting to external devices, communication interfaces, user input/output, and other functions.
 
-Maximum Differential I/O Pairs: 158
+**Maximum Differential I/O Pairs:** It has 158 Maximum Differential I/O Ports.
 
-Clock Management Tiles (CMTs): 4
+**Clock Management Tiles (CMTs):** There are 4 CMTs. The CMTs are used to generate and distribute clock signals throughout the device. The CMTs provide several features that are designed to simplify clock management and reduce power consumption.
 
-Maximum Internal Clock Frequency: 500 MHz
+**Maximum Internal Clock Frequency:** It is 500 MHz. The maximum internal clock frequency in XC6SLX100T is the highest frequency at which the FPGA can reliably operate. If a circuit operates above the maximum frequency, it can lead to unpredictable behavior, incorrect results, or even damage to the device.
 
-JTAG Ports: 1
+JTAG Ports: It has 1 JTAG Ports. The JTAG (Joint Test Action Group) interface is a widely-used standard for boundary-scan testing of digital integrated circuits, and it can also be used for programming and debugging in Xilinx Spartan-6 XC6SLX100T.
 
-Configuration Options: Master Serial, Slave Serial, SelectMAP, JTAG
+Configuration Options: There are 3 configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
+The Master Serial mode is the most commonly used configuration mode, and it allows the FPGA to be configured using a single serial configuration interface. 
+The Slave Serial mode enables multiple FPGAs to be configured in a daisy-chain fashion.
+The SelectMAP mode uses a parallel interface to configure the FPGA.
 
-Package: 676 Pin, Flip-chip BGA (27x27 mm)
+Package: There are 676 Pin, Flip-chip BGA (27x27 mm). Flip chip packaging is a type of semiconductor packaging in which the semiconductor die is mounted face-down (i.e., flipped) onto the packaging substrate. The flip chip package for the XC6SLX100T is called the FGG484 package, which has a 484-ball array.
 
 The XC6SLX100T FPGA is suitable for a wide range of applications such as high-speed communication, digital signal processing, and embedded systems. It offers a good balance between performance and cost and is widely used in industrial, scientific, and academic projects.
-
 
 ## 12. XC6SLX150
 
