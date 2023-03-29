@@ -269,6 +269,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 | 9. |TQG144  |  
 
 
+## Features
 
 ## 3. CSG324
   
