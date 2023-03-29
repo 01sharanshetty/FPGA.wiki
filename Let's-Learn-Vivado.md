@@ -6,19 +6,21 @@ Advantage: It has System Verilog
 
 Steps:
 
-First Install vivado.
+1.First Install vivado.
 
-Click on create project
+2.Click on create project
 
 
 ![1](https://user-images.githubusercontent.com/126846557/228423868-cbc26d7b-4425-4fe9-8f4d-9e1b46b8cde9.png)
 
-
+3.
 ![2](https://user-images.githubusercontent.com/126846557/228428852-1031458e-f54b-4d12-8ee7-6be3c2f86142.png)
 
+4. Choose your project location and click on next
 
 ![3](https://user-images.githubusercontent.com/126846557/228428897-09ccbb2c-96b1-4ba1-9ce3-df3cae7eec14.png)
 
+5. Choose RTL project because you will be able to add sources, create block designs in IP integrator, generate IP, run RTL analysis, synthesis, implementation, design planning and analysis.
 
 ![4](https://user-images.githubusercontent.com/126846557/228428921-49c995a9-aab7-4809-acaa-26a342bafacd.png)
 
