@@ -62,17 +62,11 @@ The XC6SLX16 is a field-programmable gate array (FPGA) from the Spartan-6 family
 Here are some details about the device:
 
 * Logic Cells: 14,579 
-
 * Block RAM: 576Kb
-
-* DSP Slices: The XC6SLX16 has 24 dedicated DSP slices, which can be used to implement digital signal processing functions such as filters and FFTs.
-
+* DSP Slices: 24
+* I/Os: 116
 * Clock Management: The device contains several clock management resources, including phase-locked loops (PLLs) and digital clock managers (DCMs), which can be used to generate and distribute clock signals.
-
-* I/Os: The XC6SLX16 has 116 user I/Os, which can be used to interface with other digital circuits or to communicate with external devices.
-
 * Configuration: The device is configured using a serial configuration interface (SPI), which allows the FPGA to be reprogrammed while it is in operation.
-
 * Power: The XC6SLX16 operates on a 1.2V core voltage and a 2.5V or 3.3V I/O voltage, and consumes up to 1.8W of power.
 
 |Packages|
