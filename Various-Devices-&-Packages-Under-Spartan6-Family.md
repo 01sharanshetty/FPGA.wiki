@@ -329,6 +329,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## Features
 
 ## 1. CPG196
+  * The CPG196 package is another package option for the Xilinx Spartan-6 FPGA family.
 
 ## 3. CSG324
   
