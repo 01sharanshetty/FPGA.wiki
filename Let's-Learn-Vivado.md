@@ -49,25 +49,25 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 <img src="https://user-images.githubusercontent.com/126846557/228457974-fc5547d5-a711-4b20-b1ef-54e5a49c6c85.png">
 
 12.
-<img src="https://user-images.githubusercontent.com/126846557/228429280-368c73c2-1cb1-4f22-a57a-f3037f351c70.png">
+<img src="https://user-images.githubusercontent.com/126846557/228459537-a453c809-dd54-4001-a0e0-83557138aa5f.png">
 
 13.
-<img src="https://user-images.githubusercontent.com/126846557/228429279-d246fca6-e7c0-4e00-ba02-4aba4853dbda.png">
+<img src="https://user-images.githubusercontent.com/126846557/228459685-4eb399a2-9f2c-4243-9208-736b9567aa74.png">
 
 14.
-<img src="https://user-images.githubusercontent.com/126846557/228429275-907412d2-9b4a-4050-b74a-f985419bfa2c.png">
+<img src="https://user-images.githubusercontent.com/126846557/228460254-c9d2bf29-05ac-4755-b5b7-f65f2c7556de.png">
 
 15.
-<img src="https://user-images.githubusercontent.com/126846557/228429274-43f4d042-c8d4-4a86-8749-fd2ec1f28a4a.png">
+<img src="https://user-images.githubusercontent.com/126846557/228460504-d1160bcd-1753-4d69-a628-53baaf77a3a9.png">
 
 16.
-<img src="https://user-images.githubusercontent.com/126846557/228429273-e7d5a98a-4e0d-4bf6-8f1b-6025bef0bc6a.png">
+<img src="https://user-images.githubusercontent.com/126846557/228461014-991219ff-907c-4b2e-ac35-e6e4e5464c6b.png">
 
 17.
-<img src="https://user-images.githubusercontent.com/126846557/228429271-c0fea39b-dbf9-46bf-96ab-faa7a6354bb5.png">
+<img src="https://user-images.githubusercontent.com/126846557/228461482-3028312b-a52e-4529-b226-445e6a689766.png">
 
 18.
-<img src="https://user-images.githubusercontent.com/126846557/228429270-755fea27-582d-451b-89cb-ae4fe233e298.png">
+<img src="https://user-images.githubusercontent.com/126846557/228461869-c87da8a4-d777-4eb9-b149-7f75a4c68028.png">
 
 19.
 <img src="https://user-images.githubusercontent.com/126846557/228429268-5e37eab9-b991-4804-b4d9-872bd372ff52.png">
