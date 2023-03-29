@@ -320,8 +320,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 | 2. | CSG225 | 
 | 3. | [CSG324](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-csg324) |  
 | 4. | [CSG484](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#4-csg484) |  
-| 5. | [FTG256]() |  
-| 6. | [FGG484]() |  
+| 5. | [FTG256](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#5-ftg256) |  
+| 6. | [FGG484](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-%26-Packages-Under-Spartan6-Family/_edit#6-fgg484) |  
 | 7. | FGG676 | 
 | 8. | FGG900 |  
 | 9. |TQG144  |  
