@@ -133,6 +133,90 @@ The XC6SLX75T is a field-programmable gate array (FPGA) device manufactured by X
 
 Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide range of applications, including digital signal processing, high-speed communication, and general-purpose computing. Its large number of logic cells, memory resources, and I/O pins make it well-suited for complex designs that require high-speed processing and data throughput.
 
+## 10. XC6SL100
+
+The XC6SL100 is a field-programmable gate array (FPGA) device from Xilinx, which belongs to the Spartan-6 family. The XC6SL100 FPGA is a versatile device that can be used for a wide range of applications, such as digital signal processing, embedded systems, and high-speed networking. Here are some of its details:
+
+**Logic Cells:** The XC6SL100 has large number of logic cells of 101,261 logic cells, which can be used to implement complex digital circuits.
+
+**Memory:** The FPGA has a total of 5.3 Mb of RAM with 4.8 Mb of block RAM, which can be used to store data or implement memory-based functions.
+
+**DSP Slices:** There's a total 180 slices, which can perform high-speed multiply-accumulate operations, making it suitable for applications such as image and video processing.
+
+**Clock Management Tiles:**  The XC6SL100 has clock management tiles that can be used to generate precise clock signals and reduce clock skew.
+
+**Maximum Frequency:** It has maximum of 400 MHz frequency.
+
+**I/O Pins:** The XC6SL100 FPGA has a total of 200 I/O Pins.
+
+**Power Consumption:** The XC6SL100 has power consumption of  1.14W at 100 MHz .
+
+overall, the XC6SL100 is a powerful FPGA that offers a good balance of logic resources, memory, and DSP capabilities, making it well-suited for a wide range of applications.
+
+
+## 11. XC6SL100T
+
+XC6SL100T is a Field Programmable Gate Array (FPGA) device manufactured by Xilinx. It belongs to the Spartan-6 family of FPGAs and is built using a 45nm process technology. Here are some of the key specifications of the XC6SL100T FPGA:
+
+**Logic Cells:** The XC6SL100T has 101,261 logic cells, which is same as that of XC6SL100.
+
+**Memory:** The FPGA has Block RAM of 4.86 Mb.
+
+**Clock Management:** The device includes a variety of clock management features, including 8 digital clock managers (DCMs) and 4 phase-locked loops (PLLs).
+
+**Maximum User I/Os:** The XC6SL100T has 332 Maximum user I/Os.
+
+**Maximum Distributed ROM & 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 10. XC6SLX150
 
 The XC6SLX150 is a member of the Xilinx Spartan-6 family of FPGAs. Here are some details about the XC6SLX150 in Xilinx 14.7:
