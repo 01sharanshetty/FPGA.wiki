@@ -8,7 +8,7 @@
 | 3. | [XC6SLX16](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-xc6slx16) |
 | 4. | [XC6SLX25](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#4-xc6slx25) |
 | 5. | [XC6SLX25T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#5-xc6slx25t)|
-| 6. |[XC6SLX45]() |
+| 6. |[XC6SLX45](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#6-xc6slx45) |
 | 7. | [XC6SLX45T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#7-xc6slx45t)|
 | 8. | [XC6SLX75](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#8-xc6slx75)  |
 | 9. | [XC6SLX75T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#9-xc6slx75t) |
