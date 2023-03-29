@@ -347,6 +347,15 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Provides a higher pin count for more complex designs
   * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7
 
+
+## 7. FGG676
+
+  * The FGG676 package has 676 pins which is a grid array package.
+  * The pin pitch (distance between adjacent pins) for this package is typically 1.0 mm.
+  * It is used for both smaller and larger FPGA devices.
+  * Provides a high pin count for complex FPGA designs
+  * It is used by Xilinx for some of its Virtex-6 FPGA devices. 
+
 ## 8. FBG900
  * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  
