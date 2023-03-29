@@ -245,26 +245,31 @@ Overall, the XC6SLX100 is a powerful and flexible FPGA that can be used in a wid
 
 
 
-## 11. XC6SL100T
+## 11. XC6SLX100T
 
-XC6SL100T is a Field Programmable Gate Array (FPGA) device manufactured by Xilinx. It belongs to the Spartan-6 family of FPGAs and is built using a 45nm process technology. Here are some of the key specifications of the XC6SL100T FPGA:
+The XC6SLX100T is a field-programmable gate array (FPGA) from the Spartan-6 family of FPGAs developed by Xilinx. Here are some of its key details:
 
-**Logic Cells:** The XC6SL100T has 101,261 logic cells, which is same as that of XC6SL100.
+Logic Cells: 101,261
 
-**Memory:** The FPGA has Block RAM of 4.86 Mb ,the block RAM controllers is suitable for a wide range of applications in areas such as telecommunications, networking, industrial automation, and military/aerospace.
+Block RAM: 4,860 Kb
 
-**Clock Management:** The device includes a variety of clock management features, including 8 digital clock managers (DCMs) and 4 phase-locked loops (PLLs).
+DSP Slices: 180
 
-**Maximum User I/Os:** The XC6SL100T has 332 Maximum user I/Os.
+Maximum User I/O: 316
 
-**Maximum Distributed RAM:** The XC6SL100T has 1.1 Mb of Maximum distributed RAM.
+Maximum Differential I/O Pairs: 158
 
-**Maximum Distributed ROM:** The XC6SL100T has 390 KB of Maximum Distributed ROM.
+Clock Management Tiles (CMTs): 4
 
-**Distributed Slices:** There's a total of 180 distributed slices.
+Maximum Internal Clock Frequency: 500 MHz
 
-Overall, The XC6SL100T FPGA supports various communication protocols, such as PCI Express, Gigabit Ethernet, and USB 2.0. It also has built-in features such as integrated PowerPC processors, high-speed transceivers. The device can be programmed using Xilinx's ISE or Vivado Design Suite software tools.
+JTAG Ports: 1
 
+Configuration Options: Master Serial, Slave Serial, SelectMAP, JTAG
+
+Package: 676 Pin, Flip-chip BGA (27x27 mm)
+
+The XC6SLX100T FPGA is suitable for a wide range of applications such as high-speed communication, digital signal processing, and embedded systems. It offers a good balance between performance and cost and is widely used in industrial, scientific, and academic projects.
 
 
 ## 12. XC6SLX150
