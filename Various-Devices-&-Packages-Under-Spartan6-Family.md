@@ -130,6 +130,14 @@ The static power consumption of the XC6SLX25T FPGA is typically around 0.5 W at 
 It's important to note that these are just typical values and actual power consumption can vary based on the specific design and operating conditions.
 In general, power consumption can be reduced by optimizing the design for lower power consumption, using lower voltages, or using power management techniques such as clock gating and power gating.
 
+Package: The XC6SLX25T FPGA is available in a variety of different packages
+
+|Packages|
+|--------|
+|[CSG324](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-csg324)|
+|FGG484|
+|FTG256|
+
 
 
 ## 6. XC6SLX45
