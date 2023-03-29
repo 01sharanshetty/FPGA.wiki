@@ -176,53 +176,7 @@ Overall, The XC6SL100T FPGA supports various communication protocols, such as PC
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 10. XC6SLX150
+## 12. XC6SLX150
 
 The XC6SLX150 is a member of the Xilinx Spartan-6 family of FPGAs. Here are some details about the XC6SLX150 in Xilinx 14.7:
 
@@ -241,7 +195,7 @@ Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperat
 
 **Power Consumption:** The XC6SLX150 FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
 
-## 11. XC6SLX150T
+## 13. XC6SLX150T
 
 The XC6SLX150T is a member of the Xilinx Spartan-6 family of FPGAs, and it is the industrial temperature range version of the XC6SLX150 FPGA. Here are some details about the XC6SLX150T in Xilinx 14.7:
 
