@@ -24,19 +24,22 @@ Steps:
 
 <img src="https://user-images.githubusercontent.com/126846557/228428921-49c995a9-aab7-4809-acaa-26a342bafacd.png">
 
-6.  If you already have the code then click on add files if not click on create file.
-    Select the target language
+6.  In the "Add Sources" screen, if you already have the code then click on add files if not click on create file. We will click "Create File" to create a new design source file.
+
+Choose the desired file type for your design, such as VHDL or Verilog, and click "Next"
+
 
 <img src="https://user-images.githubusercontent.com/126846557/228429135-49f9283b-c5aa-4231-b75b-3bd2950e3aa9.png">
 
-7. Select family of your requirement.
+7.  click "Create File" to create a new constraints file.
 
 <img src="https://user-images.githubusercontent.com/126846557/228429297-221ffb75-aa2b-46ec-bbaf-f346a9f7f9c8.png">
 
-8.
+8. Click on family and choose one according to your reqirements.
+
 <img src="https://user-images.githubusercontent.com/126846557/228429293-81bf4f4f-74c6-4686-acd3-fae4a13dc633.png">
 
-9.
+9. Specify the Board your Working on
 <img src="https://user-images.githubusercontent.com/126846557/228429292-d2d53cd8-4490-48c4-a46e-3bc4726adf6e.png">
 
 10.
