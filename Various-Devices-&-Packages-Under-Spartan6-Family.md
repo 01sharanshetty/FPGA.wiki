@@ -398,6 +398,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
   * This package has 484 pins arranged in a grid
   * Pitch (distance between adjacent pins) of 1.0mm
+  * 27mm x 27mm
   * It is often used for larger devices than the CSG324 package
   * Provides a higher pin count for more complex designs
   * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7
