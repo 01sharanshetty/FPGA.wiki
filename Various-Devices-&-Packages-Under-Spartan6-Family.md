@@ -334,6 +334,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Provides a higher pin count for more complex designs
   * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7
 
-
+## 8. FBG900
+ *The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family. 
 
 
