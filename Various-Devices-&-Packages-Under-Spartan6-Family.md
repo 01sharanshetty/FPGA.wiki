@@ -160,14 +160,19 @@ XC6SL100T is a Field Programmable Gate Array (FPGA) device manufactured by Xilin
 
 **Logic Cells:** The XC6SL100T has 101,261 logic cells, which is same as that of XC6SL100.
 
-**Memory:** The FPGA has Block RAM of 4.86 Mb.
+**Memory:** The FPGA has Block RAM of 4.86 Mb ,the block RAM controllers is suitable for a wide range of applications in areas such as telecommunications, networking, industrial automation, and military/aerospace.
 
 **Clock Management:** The device includes a variety of clock management features, including 8 digital clock managers (DCMs) and 4 phase-locked loops (PLLs).
 
 **Maximum User I/Os:** The XC6SL100T has 332 Maximum user I/Os.
 
-**Maximum Distributed ROM & 
+**Maximum Distributed RAM:** The XC6SL100T has 1.1 Mb of Maximum distributed RAM.
 
+**Maximum Distributed ROM:** The XC6SL100T has 390 KB of Maximum Distributed ROM.
+
+**Distributed Slices:** There's a total of 180 distributed slices.
+
+Overall, The XC6SL100T FPGA supports various communication protocols, such as PCI Express, Gigabit Ethernet, and USB 2.0. It also has built-in features such as integrated PowerPC processors, high-speed transceivers. The device can be programmed using Xilinx's ISE or Vivado Design Suite software tools.
 
 
 
