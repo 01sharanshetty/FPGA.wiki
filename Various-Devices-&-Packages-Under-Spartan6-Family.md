@@ -146,6 +146,12 @@ Compared to the XC6SLX25T, the XC6SLX45 has a larger capacity, with more logic c
 
 The XC6SLX45 is also part of the Spartan-6 family, which is known for its high performance and low power consumption. It is commonly used in applications such as video processing, wireless communication, and automotive systems.
 
+The static power consumption of the XC6SLX45 FPGA is typically around 0.7 W at 85°C, while the dynamic power consumption can range from 0.35 W to 3.5 W depending on the operating frequency and the specific design. The total power consumption can be estimated by adding the static and dynamic power values.
+
+It's important to note that these are just typical values and actual power consumption can vary based on the specific design and operating conditions.
+In general, power consumption can be reduced by optimizing the design for lower power consumption, using lower voltages, or using power management techniques such as clock gating and power gating.
+
+
 
 
 
