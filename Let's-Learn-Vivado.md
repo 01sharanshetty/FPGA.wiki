@@ -51,7 +51,12 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 12.
 <img src="https://user-images.githubusercontent.com/126846557/228459537-a453c809-dd54-4001-a0e0-83557138aa5f.png">
 
-13.
+13.In Vivado, a constraint file (also known as a "XDC file") is a file that contains timing, placement, and routing constraints for a particular FPGA design. These constraints are used to guide the Vivado tools during synthesis, implementation, and bitstream generation to ensure that the design meets timing requirements and is placed and routed optimally.
+
+Design Source is where you write your code ( verilog , VHDL, system verilog)
+
+Simulation Source is where you write testbench.
+
 <img src="https://user-images.githubusercontent.com/126846557/228459685-4eb399a2-9f2c-4243-9208-736b9567aa74.png">
 
 14.
@@ -70,61 +75,58 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 <img src="https://user-images.githubusercontent.com/126846557/228461869-c87da8a4-d777-4eb9-b149-7f75a4c68028.png">
 
 19.
-<img src="https://user-images.githubusercontent.com/126846557/228429268-5e37eab9-b991-4804-b4d9-872bd372ff52.png">
+<img src="https://user-images.githubusercontent.com/126846557/228498628-c43bf68b-7c4a-44cd-ac50-3eab7624d7f8.png">
 
 20.
-<img src="https://user-images.githubusercontent.com/126846557/228429267-0e5b6640-c3a0-4b49-acc2-83963e6126fc.png">
-
-21.
 <img src="https://user-images.githubusercontent.com/126846557/228434486-2934f25b-8522-43b7-b7e2-b11c7ac87427.png">
 
-22.
-<img src="https://user-images.githubusercontent.com/126846557/228429265-d44a38a0-1083-4392-b1a0-addb166fe362.png">
+21.
+<img src="https://user-images.githubusercontent.com/126846557/228499208-f7d69514-6cf4-4d99-a770-016e8f6e34e7.png">
 
-23.
+22.
 <img src="https://user-images.githubusercontent.com/126846557/228429263-eba894a1-186e-477f-82ac-586b85862ab8.png">
 
-24.
+23.
 <img src="https://user-images.githubusercontent.com/126846557/228430581-7474192a-6081-43a0-a338-c8cf42a570b4.png">
 
-25.
+24.
 <img src="https://user-images.githubusercontent.com/126846557/228430577-98c33e36-b2dc-4e9e-b190-8b705b0533df.png">
 
-26.
+25.
 <img src="https://user-images.githubusercontent.com/126846557/228430571-d39ee0be-7b86-4838-aaf0-b51952137251.png">
 
-27.
+26.
 <img src="https://user-images.githubusercontent.com/126846557/228429261-b94880fa-7bdc-49dc-a059-b547b43db714.png">
 
 
-28.
+27.
 <img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
-29.
+28.
 <img src="https://user-images.githubusercontent.com/126846557/228430558-0ffded12-1154-42e9-90c8-8febafce0c2e.png">
 
-30.
+29.
 <img src="https://user-images.githubusercontent.com/126846557/228430556-8304dc66-029b-44e9-b9d6-8c6e032a4730.png">
 
-31.
+30.
 <img src="https://user-images.githubusercontent.com/126846557/228430551-cada0451-161c-4e47-8a34-8ad2213c9b93.png">
 
-32.
+31.
 <img src="https://user-images.githubusercontent.com/126846557/228430547-e7c5bdab-0ab8-4d22-85d5-867be4f6bf6c.png">
 
-33.
+32.
 <img src="https://user-images.githubusercontent.com/126846557/228430544-ccfb4628-6b86-4738-b48c-e99d3563661f.png">
 
-34.
+33.
 <img src="https://user-images.githubusercontent.com/126846557/228430540-03f58799-57f6-4b20-a7ee-4f36ec37889d.png">
 
-35.
+34.
 <img src="https://user-images.githubusercontent.com/126846557/228430538-6b4507a7-f436-421d-974d-b39429824d61.png">
 
-36.
+35.
 <img src="https://user-images.githubusercontent.com/126846557/228430532-ba25fc96-bade-42ca-8586-907aec5f192d.png">
 
-37.
+36.
 <img src="https://user-images.githubusercontent.com/126846557/228429257-d6297a9f-8f90-4d43-b8c6-3ca97b4775c0.png">
 
 
@@ -198,5 +200,5 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 
 
 
-In Vivado, a constraint file (also known as a "XDC file") is a file that contains timing, placement, and routing constraints for a particular FPGA design. These constraints are used to guide the Vivado tools during synthesis, implementation, and bitstream generation to ensure that the design meets timing requirements and is placed and routed optimally.
+
 
