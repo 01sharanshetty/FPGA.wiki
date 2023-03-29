@@ -335,58 +335,36 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 1. CPG196
   * The CPG196 package is another package option for the Xilinx Spartan-6 FPGA family.
-
   * Pitch (distance between adjacent pins) of 1.0mm
-
   * 196-pin ceramic quad flat pack (CQFP) package.
-
   * Package dimensions of 28mm x 28mm.
-
   * Supports up to 182 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
-
   * Maximum of 65 user I/Os and 2 differential pairs for some Spartan-6 variants.
-
   * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
-
   * Suitable for applications where higher reliability or higher operating temperatures are required.
-
   * Offers a more traditional packaging option compared to BGA packages.
-
   * Can be easier to solder and assemble than BGA packages, but requires careful attention to thermal management during board layout and design.
-
   * Overall, the CPG196 package offers a different set of trade-offs compared to the BGA packages like the FBG900. 
-
   * It provides a more traditional packaging option with improved thermal performance, but with a lower maximum number of I/Os compared to some BGA 
    packages.
-
- * It is important to carefully consider the package requirements and design constraints when selecting an FPGA for a given application.
+  * It is important to carefully consider the package requirements and design constraints when selecting an FPGA for a given application.
 
 ## 2. CSG225
 
  * The CSG225 package is another package option for the Xilinx Spartan-6 FPGA family.
-
  * 225-pin ceramic ball grid array (CBGA) package.
-
  * Package dimensions of 17mm x 17mm.
-
  * Supports up to 203 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
-
  * Maximum of 113 user I/Os and 2 differential pairs for some Spartan-6 variants.
-
  * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
-
  * Suitable for applications where higher reliability or higher operating temperatures are required.
-
  * Offers a more compact packaging option compared to larger CBGA or CQFP packages.
-
  * Can be more challenging to solder and assemble than larger packages, and requires careful attention to thermal management during board layout and 
   design.
-
  * Overall, the CSG225 package offers a trade-off between package size and maximum number of I/Os compared to other package options for the Spartan-6 
  FPGA family.
-
- *  It provides improved thermal performance compared to plastic packages, but requires careful attention to thermal management during board design and assembly.
-
+ * It provides improved thermal performance compared to plastic packages, but requires careful attention to thermal management during board design and 
+   assembly.
  *  As with other package options, it is important to carefully consider the package requirements and design constraints when selecting an FPGA for a 
    given application.
 
@@ -458,25 +436,15 @@ The FGG484 package is widely used in various applications that require high pin 
 
 ## 8. FBG900
  * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
- 
  * 900-ball BGA grid with a pitch of 1mm.
-
  * 31 x 31 array of balls
-
  * 27mm x 27mm body size
-
  * Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
-
  * Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
-
  * Flip-chip package design with solder balls on the bottom surface
-
  * Ball material is typically tin-lead eutectic, with some variants available in lead-free solder
-
  * Package height is typically 1.0mm, but some variants are available in 1.2mm or 1.4mm heights
-
  * Suitable for a wide range of applications, including wired and wireless communication, video processing, and embedded processing
-
  * Requires careful board layout and assembly to ensure proper thermal management and reliable operation of the FPGA
 
 ## 9. TQG144
