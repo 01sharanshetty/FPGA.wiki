@@ -134,9 +134,11 @@ Package: The XC6SLX25T FPGA is available in a variety of different packages
 
 |Packages|
 |--------|
-|[CSG324](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-csg324)|
-|FGG484|
-|FTG256|
+|FTG256: 256-pin Fine-Pitch Thin Grid Array (TGA) package, 17x17 mm|
+|CSG225: 225-pin Chip-Scale BGA (CSBGA) package, 11x11 mm|
+|FG256: 256-pin Fine-Pitch Grid Array (FGA) package, 17x17 mm|
+|TQG144: 144-pin Thin Quad Flat Pack (TQFP) package, 20x20 mm|
+|CPG196: 196-pin Ceramic Pin Grid Array (CPGA) package, 27x27 mm|
 
 
 
