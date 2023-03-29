@@ -3,19 +3,19 @@
 
 | Serial Number | Device Name |
 | ------------  | ----------- |
-| 1. | [XC6SLX4](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#1-xc6slx4)|
-| 2. | [XC6SLX9](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#2xc6slx9)|
-| 3. | [XC6SLX16](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-xc6slx16) |
-| 4. | [XC6SLX25](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#4-xc6slx25) |
-| 5. | [XC6SLX25T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#5-xc6slx25t)|
-| 6. |[XC6SLX45](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#6-xc6slx45) |
-| 7. | [XC6SLX45T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#7-xc6slx45t)|
-| 8. | [XC6SLX75](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#8-xc6slx75)  |
-| 9. | [XC6SLX75T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#9-xc6slx75t) |
-| 10. | [XC6SLX100](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#10-xc6sl100) |
-| 11. | [XC6SLX100T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#11-xc6sl100t) |
-| 12. | [XC6SLX150](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#12-xc6slx150) |
-| 13. | [XC6SLX150T](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#13-xc6slx150t) |
+| 1. | [XC6SLX4]()|
+| 2. | [XC6SLX9]()|
+| 3. | [XC6SLX16]() |
+| 4. | [XC6SLX25]() |
+| 5. | [XC6SLX25T]()|
+| 6. |[XC6SLX45]() |
+| 7. | [XC6SLX45T]()|
+| 8. | [XC6SLX75]()  |
+| 9. | [XC6SLX75T]() |
+| 10. | [XC6SLX100]() |
+| 11. | [XC6SLX100T]() |
+| 12. | [XC6SLX150]() |
+| 13. | [XC6SLX150T]() |
 
 ##  1. XC6SLX4
 
