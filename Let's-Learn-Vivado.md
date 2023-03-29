@@ -39,14 +39,14 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 
 <img src="https://user-images.githubusercontent.com/126846557/228429293-81bf4f4f-74c6-4686-acd3-fae4a13dc633.png">
 
-9. Specify the Board your Working on
+9. 
 <img src="https://user-images.githubusercontent.com/126846557/228429292-d2d53cd8-4490-48c4-a46e-3bc4726adf6e.png">
 
-10.
-<img src="https://user-images.githubusercontent.com/126846557/228429287-756449db-c7ae-466c-b42a-671cb7082acf.png">
+10.Specify the Board your Working on
+<img src="https://user-images.githubusercontent.com/126846557/228457748-d276a9d8-fe4b-4c65-a2f7-2bb7caa32c90.png">
 
 11.
-<img src="https://user-images.githubusercontent.com/126846557/228429285-fd0cf257-bb91-430a-8ce3-df0c65069f7c.png">
+<img src="https://user-images.githubusercontent.com/126846557/228457974-fc5547d5-a711-4b20-b1ef-54e5a49c6c85.png">
 
 12.
 <img src="https://user-images.githubusercontent.com/126846557/228429280-368c73c2-1cb1-4f22-a57a-f3037f351c70.png">
