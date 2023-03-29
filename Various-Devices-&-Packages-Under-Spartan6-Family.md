@@ -335,16 +335,26 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7
 
 ## 8. FBG900
- *The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family. 
+ *The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
+ 
  *900-ball BGA grid with a pitch of 1mm.
+
  *31 x 31 array of balls
+
  *27mm x 27mm body size
+
  *Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
+
  *Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
+
  *Flip-chip package design with solder balls on the bottom surface
+
  *Ball material is typically tin-lead eutectic, with some variants available in lead-free solder
+
  *Package height is typically 1.0mm, but some variants are available in 1.2mm or 1.4mm heights
+
  *Suitable for a wide range of applications, including wired and wireless communication, video processing, and embedded processing
+
  *Requires careful board layout and assembly to ensure proper thermal management and reliable operation of the FPGA
 
 
