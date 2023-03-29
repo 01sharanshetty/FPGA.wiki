@@ -11,78 +11,78 @@ Steps:
 2.Click on create project
 
 
-(https://user-images.githubusercontent.com/126846557/228423868-cbc26d7b-4425-4fe9-8f4d-9e1b46b8cde9.png)
+<img src="https://user-images.githubusercontent.com/126846557/228423868-cbc26d7b-4425-4fe9-8f4d-9e1b46b8cde9.png">
 
 3.
-(https://user-images.githubusercontent.com/126846557/228428852-1031458e-f54b-4d12-8ee7-6be3c2f86142.png)
+<img src="https://user-images.githubusercontent.com/126846557/228428852-1031458e-f54b-4d12-8ee7-6be3c2f86142.png">
 
 4. Choose your project location and click on next
 
-(https://user-images.githubusercontent.com/126846557/228428897-09ccbb2c-96b1-4ba1-9ce3-df3cae7eec14.png)
+<img src="https://user-images.githubusercontent.com/126846557/228428897-09ccbb2c-96b1-4ba1-9ce3-df3cae7eec14.png">
 
 5. Choose RTL project because you will be able to add sources, create block designs in IP integrator, generate IP, run RTL analysis, synthesis, implementation, design planning and analysis.
 
-(https://user-images.githubusercontent.com/126846557/228428921-49c995a9-aab7-4809-acaa-26a342bafacd.png)
+<img src="https://user-images.githubusercontent.com/126846557/228428921-49c995a9-aab7-4809-acaa-26a342bafacd.png">
 
 6.  If you already have the code then click on add files if not click on create file.
     Select the target language
 
-(https://user-images.githubusercontent.com/126846557/228429135-49f9283b-c5aa-4231-b75b-3bd2950e3aa9.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429135-49f9283b-c5aa-4231-b75b-3bd2950e3aa9.png">
 
 7. Select family of your requirement.
 
-(https://user-images.githubusercontent.com/126846557/228429297-221ffb75-aa2b-46ec-bbaf-f346a9f7f9c8.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429297-221ffb75-aa2b-46ec-bbaf-f346a9f7f9c8.png">
 
-(https://user-images.githubusercontent.com/126846557/228429293-81bf4f4f-74c6-4686-acd3-fae4a13dc633.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429293-81bf4f4f-74c6-4686-acd3-fae4a13dc633.png">
 
-(https://user-images.githubusercontent.com/126846557/228429292-d2d53cd8-4490-48c4-a46e-3bc4726adf6e.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429292-d2d53cd8-4490-48c4-a46e-3bc4726adf6e.png">
 
-(https://user-images.githubusercontent.com/126846557/228429287-756449db-c7ae-466c-b42a-671cb7082acf.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429287-756449db-c7ae-466c-b42a-671cb7082acf.png">
 
-(https://user-images.githubusercontent.com/126846557/228429285-fd0cf257-bb91-430a-8ce3-df0c65069f7c.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429285-fd0cf257-bb91-430a-8ce3-df0c65069f7c.png">
 
-(https://user-images.githubusercontent.com/126846557/228429280-368c73c2-1cb1-4f22-a57a-f3037f351c70.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429280-368c73c2-1cb1-4f22-a57a-f3037f351c70.png">
 
-(https://user-images.githubusercontent.com/126846557/228429279-d246fca6-e7c0-4e00-ba02-4aba4853dbda.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429279-d246fca6-e7c0-4e00-ba02-4aba4853dbda.png">
 
-(https://user-images.githubusercontent.com/126846557/228429275-907412d2-9b4a-4050-b74a-f985419bfa2c.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429275-907412d2-9b4a-4050-b74a-f985419bfa2c.png">
 
-(https://user-images.githubusercontent.com/126846557/228429274-43f4d042-c8d4-4a86-8749-fd2ec1f28a4a.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429274-43f4d042-c8d4-4a86-8749-fd2ec1f28a4a.png">
 
-(https://user-images.githubusercontent.com/126846557/228429273-e7d5a98a-4e0d-4bf6-8f1b-6025bef0bc6a.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429273-e7d5a98a-4e0d-4bf6-8f1b-6025bef0bc6a.png">
 
-(https://user-images.githubusercontent.com/126846557/228429271-c0fea39b-dbf9-46bf-96ab-faa7a6354bb5.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429271-c0fea39b-dbf9-46bf-96ab-faa7a6354bb5.png">
 
-(https://user-images.githubusercontent.com/126846557/228429270-755fea27-582d-451b-89cb-ae4fe233e298.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429270-755fea27-582d-451b-89cb-ae4fe233e298.png">
 
-(https://user-images.githubusercontent.com/126846557/228429268-5e37eab9-b991-4804-b4d9-872bd372ff52.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429268-5e37eab9-b991-4804-b4d9-872bd372ff52.png">
 
-(https://user-images.githubusercontent.com/126846557/228429267-0e5b6640-c3a0-4b49-acc2-83963e6126fc.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429267-0e5b6640-c3a0-4b49-acc2-83963e6126fc.png">
 
-(https://user-images.githubusercontent.com/126846557/228434486-2934f25b-8522-43b7-b7e2-b11c7ac87427.png)
+<img src="https://user-images.githubusercontent.com/126846557/228434486-2934f25b-8522-43b7-b7e2-b11c7ac87427.png">
 
 
-(https://user-images.githubusercontent.com/126846557/228429265-d44a38a0-1083-4392-b1a0-addb166fe362.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429265-d44a38a0-1083-4392-b1a0-addb166fe362.png">
 
-(https://user-images.githubusercontent.com/126846557/228429263-eba894a1-186e-477f-82ac-586b85862ab8.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429263-eba894a1-186e-477f-82ac-586b85862ab8.png">
 
-(https://user-images.githubusercontent.com/126846557/228430581-7474192a-6081-43a0-a338-c8cf42a570b4.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430581-7474192a-6081-43a0-a338-c8cf42a570b4.png">
 
-(https://user-images.githubusercontent.com/126846557/228430577-98c33e36-b2dc-4e9e-b190-8b705b0533df.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430577-98c33e36-b2dc-4e9e-b190-8b705b0533df.png">
 
-(https://user-images.githubusercontent.com/126846557/228430571-d39ee0be-7b86-4838-aaf0-b51952137251.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430571-d39ee0be-7b86-4838-aaf0-b51952137251.png">
 
-(https://user-images.githubusercontent.com/126846557/228429261-b94880fa-7bdc-49dc-a059-b547b43db714.png)
+<img src="https://user-images.githubusercontent.com/126846557/228429261-b94880fa-7bdc-49dc-a059-b547b43db714.png">
 
-(https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
-(https://user-images.githubusercontent.com/126846557/228430558-0ffded12-1154-42e9-90c8-8febafce0c2e.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430558-0ffded12-1154-42e9-90c8-8febafce0c2e.png">
 
-(https://user-images.githubusercontent.com/126846557/228430556-8304dc66-029b-44e9-b9d6-8c6e032a4730.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430556-8304dc66-029b-44e9-b9d6-8c6e032a4730.png">
 
-(https://user-images.githubusercontent.com/126846557/228430551-cada0451-161c-4e47-8a34-8ad2213c9b93.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430551-cada0451-161c-4e47-8a34-8ad2213c9b93.png">
 
-(https://user-images.githubusercontent.com/126846557/228430547-e7c5bdab-0ab8-4d22-85d5-867be4f6bf6c.png)
+<img src="https://user-images.githubusercontent.com/126846557/228430547-e7c5bdab-0ab8-4d22-85d5-867be4f6bf6c.png">
 
 <img src="https://user-images.githubusercontent.com/126846557/228430544-ccfb4628-6b86-4738-b48c-e99d3563661f.png">
 
