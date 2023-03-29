@@ -265,14 +265,14 @@ The XC6SLX100T is a field-programmable gate array (FPGA) from the Spartan-6 fami
 
 **Maximum Internal Clock Frequency:** It is 500 MHz. The maximum internal clock frequency in XC6SLX100T is the highest frequency at which the FPGA can reliably operate. If a circuit operates above the maximum frequency, it can lead to unpredictable behavior, incorrect results, or even damage to the device.
 
-JTAG Ports: It has 1 JTAG Ports. The JTAG (Joint Test Action Group) interface is a widely-used standard for boundary-scan testing of digital integrated circuits, and it can also be used for programming and debugging in Xilinx Spartan-6 XC6SLX100T.
+**JTAG Ports:** It has 1 JTAG Ports. The JTAG (Joint Test Action Group) interface is a widely-used standard for boundary-scan testing of digital integrated circuits, and it can also be used for programming and debugging in Xilinx Spartan-6 XC6SLX100T.
 
-Configuration Options: There are 3 configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
+**Configuration Options:** There are 3 configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
 The Master Serial mode is the most commonly used configuration mode, and it allows the FPGA to be configured using a single serial configuration interface. 
 The Slave Serial mode enables multiple FPGAs to be configured in a daisy-chain fashion.
 The SelectMAP mode uses a parallel interface to configure the FPGA.
 
-Package: There are 676 Pin, Flip-chip BGA (27x27 mm). Flip chip packaging is a type of semiconductor packaging in which the semiconductor die is mounted face-down (i.e., flipped) onto the packaging substrate. The flip chip package for the XC6SLX100T is called the FGG484 package, which has a 484-ball array.
+**Package:** There are 676 Pin, Flip-chip BGA (27x27 mm). Flip chip packaging is a type of semiconductor packaging in which the semiconductor die is mounted face-down (i.e., flipped) onto the packaging substrate. The flip chip package for the XC6SLX100T is called the FGG484 package, which has a 484-ball array.
 
 The XC6SLX100T FPGA is suitable for a wide range of applications such as high-speed communication, digital signal processing, and embedded systems. It offers a good balance between performance and cost and is widely used in industrial, scientific, and academic projects.
 
