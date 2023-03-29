@@ -61,9 +61,9 @@ Power Consumption: The XC6SLX9 FPGA has a typical power consumption of 0.54W at 
 The XC6SLX16 is a field-programmable gate array (FPGA) from the Spartan-6 family of FPGAs manufactured by Xilinx. 
 Here are some details about the device:
 
-* Logic Cells: The XC6SLX16 has 14,579 logic cells, which can be used to implement various digital logic functions.
+* Logic Cells: 14,579 
 
-* Block RAM: The device contains 576 kilobits of block RAM, which can be used as high-speed memory.
+* Block RAM: 576Kb
 
 * DSP Slices: The XC6SLX16 has 24 dedicated DSP slices, which can be used to implement digital signal processing functions such as filters and FFTs.
 
