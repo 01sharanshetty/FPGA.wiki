@@ -3,7 +3,7 @@
 
 | Serial Number | Device Name |
 | ------------  | ----------- |
-| 1. | [XC6SLX4]()|
+| 1. | [XC6SLX4](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#1-xc6slx4)|
 | 2. | [XC6SLX9]()|
 | 3. | [XC6SLX16](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#3-xc6slx16) |
 | 4. | [XC6SLX25](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family#4-xc6slx25) |
