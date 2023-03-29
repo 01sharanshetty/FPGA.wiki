@@ -125,6 +125,11 @@ The XC6SLX25T is a mid-range FPGA that offers a good balance between performance
 
 The "T" at the end of the device name indicates that it is a lead-free RoHS-compliant version of the FPGA.
 
+The static power consumption of the XC6SLX25T FPGA is typically around 0.5 W at 85°C, while the dynamic power consumption can range from 0.25 W to 2.5 W depending on the operating frequency and the specific design. The total power consumption can be estimated by adding the static and dynamic power values
+
+
+
+
 ## 6. XC6SLX45
 The XC6SLX45 is also a field-programmable gate array (FPGA) manufactured by Xilinx, and it is part of the Spartan-6 family of FPGAs. Like the XC6SLX25T, it is designed to provide high-performance logic solutions for a variety of applications.
 
