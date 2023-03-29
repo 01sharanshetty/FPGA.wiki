@@ -24,7 +24,12 @@ Steps:
 
 ![4](https://user-images.githubusercontent.com/126846557/228428921-49c995a9-aab7-4809-acaa-26a342bafacd.png)
 
+6.  If you already have the code then click on add files if not click on create file.
+    Select the target language
+7.
 ![Screenshot (113)](https://user-images.githubusercontent.com/126846557/228429135-49f9283b-c5aa-4231-b75b-3bd2950e3aa9.png)
+
+8. Select family of your 
 
 ![Screenshot (114)](https://user-images.githubusercontent.com/126846557/228429297-221ffb75-aa2b-46ec-bbaf-f346a9f7f9c8.png)
 
