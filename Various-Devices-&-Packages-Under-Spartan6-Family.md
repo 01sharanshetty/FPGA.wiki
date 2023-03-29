@@ -125,8 +125,9 @@ The XC6SLX25T is a mid-range FPGA that offers a good balance between performance
 
 The "T" at the end of the device name indicates that it is a lead-free RoHS-compliant version of the FPGA.
 
-The static power consumption of the XC6SLX25T FPGA is typically around 0.5 W at 85°C, while the dynamic power consumption can range from 0.25 W to 2.5 W depending on the operating frequency and the specific design. The total power consumption can be estimated by adding the static and dynamic power values
-
+The static power consumption of the XC6SLX25T FPGA is typically around 0.5 W at 85°C, while the dynamic power consumption can range from 0.25 W to 2.5 W depending on the operating frequency and the specific design. The total power consumption can be estimated by adding the static and dynamic power values.
+It's important to note that these are just typical values and actual power consumption can vary based on the specific design and operating conditions.
+In general, power consumption can be reduced by optimizing the design for lower power consumption, using lower voltages, or using power management techniques such as clock gating and power gating.
 
 
 
