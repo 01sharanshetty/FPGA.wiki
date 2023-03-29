@@ -228,25 +228,27 @@ The XC6SLX75T is a field-programmable gate array (FPGA) device manufactured by X
 
 Overall, the XC6SLX75T is a high-performance FPGA that can be used in a wide range of applications, including digital signal processing, high-speed communication, and general-purpose computing. Its large number of logic cells, memory resources, and I/O pins make it well-suited for complex designs that require high-speed processing and data throughput.
 
-## 10. XC6SL100
 
-The XC6SL100 is a field-programmable gate array (FPGA) device from Xilinx, which belongs to the Spartan-6 family. The XC6SL100 FPGA is a versatile device that can be used for a wide range of applications, such as digital signal processing, embedded systems, and high-speed networking. Here are some of its details:
+## 10. XC6SLX100
 
-**Logic Cells:** The XC6SL100 has large number of logic cells of 101,261 logic cells, which can be used to implement complex digital circuits.
+The XC6SLX100 is a field-programmable gate array (FPGA) manufactured by Xilinx. Here are some of its key details:
 
-**Memory:** The FPGA has a total of 5.3 Mb of RAM with 4.8 Mb of block RAM, which can be used to store data or implement memory-based functions.
+**Logic cells:** The XC6SLX100 contains 101,261 logic cells, which are used to implement complex digital circuits.
 
-**DSP Slices:** There's a total 180 slices, which can perform high-speed multiply-accumulate operations, making it suitable for applications such as image and video processing.
+**Memory:** The FPGA has 4.9 Mb of block RAM, which is used for storing data.
 
-**Clock Management Tiles:**  The XC6SL100 has clock management tiles that can be used to generate precise clock signals and reduce clock skew.
+**DSP slices:** The device contains 240 dedicated digital signal processing (DSP) slices, which are used for performing mathematical operations on data streams.
 
-**Maximum Frequency:** It has maximum of 400 MHz frequency.
+**I/O pins:** The XC6SLX100 has 324 I/O pins, which can be configured as input or output ports, and support a range of signaling standards, such as LVDS, SSTL, and HSTL.
 
-**I/O Pins:** The XC6SL100 FPGA has a total of 200 I/O Pins.
+**Clocking resources:** The device has up to eight Digital Clock Managers (DCMs), which provide flexible clock generation and management capabilities.
 
-**Power Consumption:** The XC6SL100 has power consumption of  1.14W at 100 MHz .
+**Configuration memory:** The XC6SLX100 can be programmed using Xilinx's proprietary configuration technology, which involves loading a bitstream into the device's configuration memory.
 
-overall, the XC6SL100 is a powerful FPGA that offers a good balance of logic resources, memory, and DSP capabilities, making it well-suited for a wide range of applications.
+**Package options:** The XC6SLX100 is available in a range of package options, including the FG484, FG676, and FF1156 packages.
+
+Overall, the XC6SLX100 is a powerful and flexible FPGA that can be used in a wide range of applications, such as digital signal processing, communications, and high-performance computing.
+
 
 
 ## 11. XC6SL100T
