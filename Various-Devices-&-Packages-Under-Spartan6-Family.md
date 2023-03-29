@@ -334,6 +334,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## Features
 
+## 1. CPG196
+
 ## 3. CSG324
   
   * This package has 324 pins arranged in a grid
