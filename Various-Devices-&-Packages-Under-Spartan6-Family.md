@@ -52,6 +52,7 @@ I/O Pins: The XC6SLX9 FPGA has 93 I/O pins, which can be used for interfacing wi
 Clock Management: The XC6SLX9 FPGA features a range of clock management resources, including PLLs and DCMs, which can be used to generate and distribute clocks within the FPGA.
 
 Configuration: The XC6SLX9 FPGA can be configured using a range of methods, including JTAG, SPI, and BPI flash.
+
 Operating Temperature: The XC6SLX9 FPGA is designed to operate over a temperature range of -40°C to 100°C, making it suitable for use in high-temperature environments.
 
 Power Consumption: The XC6SLX9 FPGA has a typical power consumption of 0.54W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
