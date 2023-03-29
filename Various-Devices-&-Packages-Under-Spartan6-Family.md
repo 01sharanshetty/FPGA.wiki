@@ -161,7 +161,13 @@ The static power consumption of the XC6SLX45 FPGA is typically around 0.7 W at 8
 It's important to note that these are just typical values and actual power consumption can vary based on the specific design and operating conditions.
 In general, power consumption can be reduced by optimizing the design for lower power consumption, using lower voltages, or using power management techniques such as clock gating and power gating.
 
-
+|Packages|
+|--------|
+|FTG256: 256-pin Fine-Pitch Thin Grid Array (TGGA) package, 17x17 mm|
+|FGG484: 484-pin Fine-Pitch Grid Array (FGA) package, 27x27 mm|
+|CSG324: 324-pin Chip-Scale BGA (CSBGA) package, 15x15 mm|
+|TQG144: 144-pin Thin Quad Flat Pack (TQFP) package, 20x20 mm|
+|CPG196: 196-pin Ceramic Pin Grid Array (CPGA) package, 27x27 mm|
 
 
 
