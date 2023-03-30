@@ -101,7 +101,7 @@ Simulation Source is where you write testbench.
 <img src="https://user-images.githubusercontent.com/126846557/228429261-b94880fa-7bdc-49dc-a059-b547b43db714.png">
 
 
-27.
+27. We will add testbench file now
 <img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
 28.
