@@ -56,3 +56,13 @@ The Dual Port Block RAM (or DPRAM) configuration behaves exactly the same way as
 
 ![image](https://user-images.githubusercontent.com/126483491/228814158-02699513-f434-4c68-852b-2b9bdb3636c6.png)
 
+
+### 3. FIFO BRAM Configuration
+
+FIFO means First In First Out and they are used all over the place in FPGA design. Any time you need to buffer some data between two interfaces you’ll use a FIFO. Or if you want to cross clock domains, or if you want to buffer a row of image data and manipulate it, or if you want to send data off-chip to a DDR memory, these all require the use of a Block RAM FIFO.
+
+![image](https://user-images.githubusercontent.com/126483491/228819205-03de837f-66b2-4642-b9f3-cf199ff06181.png)
+
+
+
+
