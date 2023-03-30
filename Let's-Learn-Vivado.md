@@ -71,8 +71,7 @@ Simulation Source is where you write testbench.
 17.
 <img src="https://user-images.githubusercontent.com/126846557/228461482-3028312b-a52e-4529-b226-445e6a689766.png">
 
-18.
-If you want you can initialize your input here.
+18. If you want you can initialize your input here.
 
 <img src="https://user-images.githubusercontent.com/126846557/228461869-c87da8a4-d777-4eb9-b149-7f75a4c68028.png">
 
@@ -88,7 +87,8 @@ If you want you can initialize your input here.
 22.
 <img src="https://user-images.githubusercontent.com/126846557/228429263-eba894a1-186e-477f-82ac-586b85862ab8.png">
 
-23.
+23.Since we did not add testbench we will give values to A and B.
+
 <img src="https://user-images.githubusercontent.com/126846557/228430581-7474192a-6081-43a0-a338-c8cf42a570b4.png">
 
 24.
