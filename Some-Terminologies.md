@@ -39,6 +39,19 @@ A multiplexer-based logic module is typically composed of a tree of 2-to-1 MUXes
 * Each FPGA has a different amount of Block RAM, so depending on our application we may need more or less Block RAM. 
 
 
+## Different BRAM Configurations
+
+### 1. Single Port BRAM Configuration
+
+The Single Port Block RAM configuration is useful when there is just one interface that needs to retrieve data. This is the simplest configuration
+
+![image](https://user-images.githubusercontent.com/126483491/228814246-0b55b6e3-9dce-4e5e-8323-431155cbc238.png)
 
 
+
+### 2. Dual Port BRAM Configuration
+
+The Dual Port Block RAM (or DPRAM) configuration behaves exactly the same way as the single port configuration, except you have another port available for reading and writing data. Both Port A and Port B behave exactly the same. Port A can perform a read on Address 0 on the same clock cycle that Port B is writing to address 200. Therefore a DPRAM is able to perform a write on one address while reading from a completely different address.
+
+![image](https://user-images.githubusercontent.com/126483491/228814158-02699513-f434-4c68-852b-2b9bdb3636c6.png)
 
