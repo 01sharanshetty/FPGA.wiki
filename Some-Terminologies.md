@@ -44,6 +44,7 @@ A multiplexer-based logic module is typically composed of a tree of 2-to-1 MUXes
 ### 1. Single Port BRAM Configuration
 
 The Single Port Block RAM configuration is useful when there is just one interface that needs to retrieve data. This is the simplest configuration
+One example would be storing Read-Only Data that is written to a fixed value when the FPGA is programmed.
 
 ![image](https://user-images.githubusercontent.com/126483491/228814246-0b55b6e3-9dce-4e5e-8323-431155cbc238.png)
 
