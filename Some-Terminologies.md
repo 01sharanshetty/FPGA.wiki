@@ -19,9 +19,11 @@ A multiplexer-based logic module is typically composed of a tree of 2-to-1 MUXes
 ## 2. Memory Based Logic Cells
 
 * A memory based logic cell is also called look-up table (LUT) based logic cell
-* Any function of up to K variables can be implemented by a k-input LUT (memory).
+* A lookup table (LUT) is a digital circuit that can be used to implement any Boolean function in FPGA design.
 * D flip-flops can be included in LUT based logic cells to implement sequential circuits.
 
 ![image](https://user-images.githubusercontent.com/126483491/228763693-46479ac1-7e68-49e3-be3d-8e0ab8254e8f.png)
+
+
 
 
