@@ -63,6 +63,11 @@ FIFO means First In First Out and they are used all over the place in FPGA desig
 
 ![image](https://user-images.githubusercontent.com/126483491/228819205-03de837f-66b2-4642-b9f3-cf199ff06181.png)
 
+# DSP slices (Digital Signal Processing slices)
 
+* DSP slices (Digital Signal Processing slices) are specialized hardware blocks found in FPGAs (Field Programmable Gate Arrays) that are designed to perform digital signal processing operations.
+* DSP slices are composed of configurable arithmetic logic units (ALUs) that can be programmed to perform complex math operations such as multiplication, addition, subtraction, and division on digital signals.
+* DSP slices are often used in applications that require digital signal processing, such as video and audio processing, wireless communication, radar, and medical imaging. They can also be used to implement other functions that require complex arithmetic operations, such as encryption and decryption.
+* The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
 
 
