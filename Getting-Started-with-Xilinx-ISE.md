@@ -121,6 +121,11 @@ This will open up a new window called iMPACT
 
 ![image](https://user-images.githubusercontent.com/107136628/229364079-0ea1253a-3738-4bbb-be4d-df21f1ffcf12.png)
 
+Double click on Boundary scan.
+
+![image](https://user-images.githubusercontent.com/107136628/229364139-05b0c379-176f-4bd3-afd8-20f26a900feb.png)
+
+
 
 
 
