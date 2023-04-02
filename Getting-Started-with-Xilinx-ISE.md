@@ -95,6 +95,11 @@ Verify the logic using the waveform.
 
 ![image](https://user-images.githubusercontent.com/107136628/229363194-ed943799-ffa2-4537-a878-005f9a1b05f1.png)
 
+Now remove the TestBench file by right clicking on it and then Remove.
+
+![image](https://user-images.githubusercontent.com/107136628/229363360-ccf644af-b060-4a58-aee0-5e7561d94274.png)
+
+
 
 
 
