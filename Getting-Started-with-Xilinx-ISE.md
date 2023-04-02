@@ -48,6 +48,20 @@ This will show the RTL schematic. The RTL schematic is as follows.
 
 ![image](https://user-images.githubusercontent.com/107136628/229361674-9aa1c943-fe9b-4e3a-b671-160dbd0cc495.png)
 
+Next step is to check the Technology schematic. Double Click on View Technology Schematic.
+
+![image](https://user-images.githubusercontent.com/107136628/229362009-06600309-8cac-4649-b165-e64540317c50.png)
+This will show the Technology Schematic. It looks as follows.
+
+![image](https://user-images.githubusercontent.com/107136628/229362061-68b0a171-c9ed-4e2b-b58f-fac8b39865a7.png)
+
+Double Clicking on the LUT in the Schematic will give details such as the Schematic, Equation, Truth table and K-Map of the Look Up Table(LUT).
+
+![image](https://user-images.githubusercontent.com/107136628/229362195-3554d40a-9687-4aed-a284-e41bb7fc745a.png)
+![image](https://user-images.githubusercontent.com/107136628/229362213-7e566c4d-3bb5-417c-8894-a38812bfc853.png)
+![image](https://user-images.githubusercontent.com/107136628/229362231-9e4cabaa-cff9-4ba2-ac36-f3fe64fef7a1.png)
+![image](https://user-images.githubusercontent.com/107136628/229362242-3f054b2b-0eb3-490d-91ca-2e408f3799ec.png)
+
 
 
 
