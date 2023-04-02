@@ -99,11 +99,28 @@ Now remove the TestBench file by right clicking on it and then Remove.
 
 ![image](https://user-images.githubusercontent.com/107136628/229363360-ccf644af-b060-4a58-aee0-5e7561d94274.png)
 
+
+Now add the UCF file. Project>Add source> select the ucf file.
+
+![ezgif com-resize (5)](https://user-images.githubusercontent.com/107136628/229363840-fea67fe1-89dd-40fd-a77b-715ffd361c4d.gif)
+
+
 Click on Implement design.
 
 ![image](https://user-images.githubusercontent.com/107136628/229363599-b5d35f75-7a5d-4722-81e5-35379ee707b0.png)
 
-Once Implement Design is done Double click on Generate programming file
+Once Implement Design is done Double click on Generate programming file.
+
+![image](https://user-images.githubusercontent.com/107136628/229363943-68f8096c-7374-4b98-b024-eba0e9819c58.png)
+
+Next step is to configure the device. Expand Configure Target Device and double click on Manage Configuration Project (iMPACT).
+
+![image](https://user-images.githubusercontent.com/107136628/229364040-d043053a-1872-4621-87a7-ecd06f3b9543.png)
+
+This will open up a new window called iMPACT
+
+![image](https://user-images.githubusercontent.com/107136628/229364079-0ea1253a-3738-4bbb-be4d-df21f1ffcf12.png)
+
 
 
 
