@@ -62,6 +62,15 @@ Double Clicking on the LUT in the Schematic will give details such as the Schema
 ![image](https://user-images.githubusercontent.com/107136628/229362231-9e4cabaa-cff9-4ba2-ac36-f3fe64fef7a1.png)
 ![image](https://user-images.githubusercontent.com/107136628/229362242-3f054b2b-0eb3-490d-91ca-2e408f3799ec.png)
 
+Next step is Check Syntax.Double Click on Check Syntax.
+
+![image](https://user-images.githubusercontent.com/107136628/229362315-8a240f8a-6cb5-4ae2-bc51-c05fafff869a.png)
+
+After Check syntax is Successful double click on Generate Post-Synthesis Simulation Model.
+
+![Screenshot from 2023-04-02 20-50-46](https://user-images.githubusercontent.com/107136628/229362464-ec63dd88-c97b-4477-8bb4-da1a7ae4257c.png)
+
+
 
 
 
