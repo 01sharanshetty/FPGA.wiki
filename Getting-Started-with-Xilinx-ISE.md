@@ -30,5 +30,12 @@ Next project settings will open up, select the following settings for it.
 
 ![ezgif com-resize (2)](https://user-images.githubusercontent.com/107136628/229356401-e8f622e1-4d19-4fb5-8419-327ede2ff467.gif)
 
+Next step is to add the source file. Go to Project>Add source> select the desired file.
+You can also create your own source file by creating one.
+
+![ezgif com-resize (3)](https://user-images.githubusercontent.com/107136628/229360549-b7e74e9e-1330-4362-abc6-9d970c6fa9a7.gif)
+
+
+
 
 
