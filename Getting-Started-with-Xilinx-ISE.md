@@ -13,3 +13,20 @@ Next step is to close any projects that are open.
 To close Project in the toolbar go to File>Close Project.
 
 ![ezgif com-resize (1)](https://user-images.githubusercontent.com/107136628/229355510-ab6fc339-fd6e-4fd7-9318-f8be9ea30a24.gif)
+
+Let us now start by Creating a new Project!
+Go to File>New Project.
+A new window will open fill in the name of the project and select the desired location. Under top level source type select HDL.
+Next project settings will open up, select the following settings for it.
+
+* Evaluation Development Board - None Specified
+* Product Category- All
+* Family- Spartan 6
+* Device- XC6SLX9
+* Package- TQG144
+* Synthesis Tool- XST (Verilog/VHDL)
+* Simulator- iSim (VHDL/Verilog)
+* Preferred Language- Verilog
+
+![ezgif com-resize (2)](https://user-images.githubusercontent.com/107136628/229356401-e8f622e1-4d19-4fb5-8419-327ede2ff467.gif)
+
