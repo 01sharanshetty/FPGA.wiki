@@ -40,6 +40,16 @@ Double click on Synthesize XST.
 
 ![image](https://user-images.githubusercontent.com/107136628/229360956-1c6b01bc-d241-4212-b1be-0cf1d33bd25e.png)
 
+Next step is to check the RTL schematic. Double Click on View RTL Schematic.
+
+![image](https://user-images.githubusercontent.com/107136628/229361584-e03eefb5-11b6-4596-a74d-648b74cdbf85.png)
+
+This will show the RTL schematic. The RTL schematic is as follows.
+
+![image](https://user-images.githubusercontent.com/107136628/229361674-9aa1c943-fe9b-4e3a-b671-160dbd0cc495.png)
+
+
+
 
 
 
