@@ -35,6 +35,12 @@ You can also create your own source file by creating one.
 
 ![ezgif com-resize (3)](https://user-images.githubusercontent.com/107136628/229360549-b7e74e9e-1330-4362-abc6-9d970c6fa9a7.gif)
 
+Next Step is Synthesize.
+Double click on Synthesize XST.
+
+![image](https://user-images.githubusercontent.com/107136628/229360956-1c6b01bc-d241-4212-b1be-0cf1d33bd25e.png)
+
+
 
 
 
