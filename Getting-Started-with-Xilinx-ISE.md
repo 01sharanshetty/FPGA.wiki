@@ -99,6 +99,12 @@ Now remove the TestBench file by right clicking on it and then Remove.
 
 ![image](https://user-images.githubusercontent.com/107136628/229363360-ccf644af-b060-4a58-aee0-5e7561d94274.png)
 
+Click on Implement design.
+
+![image](https://user-images.githubusercontent.com/107136628/229363599-b5d35f75-7a5d-4722-81e5-35379ee707b0.png)
+
+Once Implement Design is done Double click on Generate programming file
+
 
 
 
