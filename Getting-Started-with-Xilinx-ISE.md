@@ -70,6 +70,31 @@ After Check syntax is Successful double click on Generate Post-Synthesis Simulat
 
 ![Screenshot from 2023-04-02 20-50-46](https://user-images.githubusercontent.com/107136628/229362464-ec63dd88-c97b-4477-8bb4-da1a7ae4257c.png)
 
+Adding a Stimulus Block
+Go to Project>Add Source> Select the testbench file.
+
+![ezgif com-resize (4)](https://user-images.githubusercontent.com/107136628/229362737-89ba228c-2c7f-498e-a4e6-47b1f4d0529d.gif)
+
+Select the View to Simulation.
+
+![image](https://user-images.githubusercontent.com/107136628/229362797-cb75514a-2020-4340-8ce1-8f7abd0a006f.png)
+
+Double Click on Behavioral Check Syntax.
+
+![Screenshot from 2023-04-02 20-59-48](https://user-images.githubusercontent.com/107136628/229362925-4b485be1-b869-4ca5-99f0-33852f9d19bf.png)
+
+After Behavioral Check Syntax is completed successfully. Double Click on Simulate Behavioral Model.
+
+![image](https://user-images.githubusercontent.com/107136628/229363022-c85c8ec6-05b0-4fe1-be8a-e21efe138ce3.png)
+
+This will open up a new window called I-Simulator.
+
+![image](https://user-images.githubusercontent.com/107136628/229363100-cd1f52c5-039c-4b75-b611-62b4c6dd346d.png)
+
+Verify the logic using the waveform.
+
+![image](https://user-images.githubusercontent.com/107136628/229363194-ed943799-ffa2-4537-a878-005f9a1b05f1.png)
+
 
 
 
