@@ -2,11 +2,24 @@
 
 ![image](https://user-images.githubusercontent.com/126483491/229524420-af08d554-17df-40aa-ad07-a5cc52caa355.png)
 
+There are three basic building blocks of digital logic: 
+* CLBs (Configurable Logic Blocks)
+* Slices
+* Logic Cells.
 
-![image](https://user-images.githubusercontent.com/126483491/229416358-77c02217-eb0b-499f-ba1f-dcf1e217438f.png)
+# CLB (Configurable Logic Block) 
+
+A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It contains multiple Slices, along with other components such as Carry Logic and Block RAM. A CLB can implement more complex and larger functions than a Slice or Logic Cell.
 
 * Each CLB has 2 slices
 * These two slices do not have direct connections to each other, and each slice is organized as a column
+
+
+![image](https://user-images.githubusercontent.com/126483491/229416358-77c02217-eb0b-499f-ba1f-dcf1e217438f.png)
+
+## Slice
+
+A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a 4-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 4 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible, and can be cascaded to create complex logic functions.
 
 ![image](https://user-images.githubusercontent.com/126483491/229470335-5ec3bb75-4d3e-484b-bf38-6261fc597598.png)
 
@@ -14,25 +27,15 @@
 
 # Logic cells
 
-* An FPGA contains a large number of logic cells. 
-* Each logic cell
-can be configured to implement a certain set of functions.
-* Each logic cell has a fixed number of inputs and outputs.
- Memory Based Logic Cells
-* In modern FPGAs such as Spartan-6, a logic cell typically consists of a Look-Up Table (LUT) and a flip-flop, which can be programmed to implement a wide range of logic functions.
-
+A Logic Cell is a basic building block of digital logic that can be implemented using a variety of technologies, including LUTs, Multiplexers, Flip-Flops, and other components. Logic Cells can be used to implement a wide range of digital functions, including combinatorial and sequential logic. In Spartan-6 FPGAs, Logic Cells are typically used to implement small and simple functions
 
 
 ![image](https://user-images.githubusercontent.com/126483491/228763693-46479ac1-7e68-49e3-be3d-8e0ab8254e8f.png)
 
 
-## Difference between CLBs and Logic cells
+## Difference between CLB, Slice and Logic cells
 
-|     CLB     |    Logic cells    |
-|------------ | ----------------- |
-|1. A configurable logic block (CLB) is a basic building block of an FPGA that can be configured to implement any desired digital logic function.            |1. A logic cell, on the other hand, is a fundamental element within a CLB that performs a specific logic function. |
-|2. A CLB is a larger, more complex structure that typically contains multiple logic cells |2. A logic cell is a basic building block within a CLB|
-
+The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs are their size and the complexity of the functions they can implement. CLBs are the largest and most complex building blocks, while Slices are smaller and more flexible, and Logic Cells are the smallest and simplest building blocks.
 
 
 # Block RAM
