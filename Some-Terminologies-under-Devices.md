@@ -1,11 +1,7 @@
+# Spartan-6 FPGA Architecture 
 
+![image](https://user-images.githubusercontent.com/126483491/229524420-af08d554-17df-40aa-ad07-a5cc52caa355.png)
 
-![image](https://user-images.githubusercontent.com/126483491/229493991-41a90ba9-488d-40a8-8cda-d2594e31a276.png)
-
-
-
-
-<img src="https://user-images.githubusercontent.com/102989131/229052848-0dff8a74-905c-4da9-8972-408737b45278.png" height=500, width=500>
 
 ![image](https://user-images.githubusercontent.com/126483491/229416358-77c02217-eb0b-499f-ba1f-dcf1e217438f.png)
 
