@@ -19,10 +19,9 @@
 can be configured to implement a certain set of functions.
 * Each logic cell has a fixed number of inputs and outputs.
  Memory Based Logic Cells
+* In modern FPGAs such as Spartan-6, a logic cell typically consists of a Look-Up Table (LUT) and a flip-flop, which can be programmed to implement a wide range of logic functions.
 
-* A memory based logic cell is also called look-up table (LUT) based logic cell
-* A lookup table (LUT) is a digital circuit that can be used to implement any Boolean function in FPGA design.
-* D flip-flops can be included in LUT based logic cells to implement sequential circuits.
+
 
 ![image](https://user-images.githubusercontent.com/126483491/228763693-46479ac1-7e68-49e3-be3d-8e0ab8254e8f.png)
 
