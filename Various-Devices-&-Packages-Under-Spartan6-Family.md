@@ -378,7 +378,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
  * Pitch (distance between adjacent pins) of 0.8mm
  * Package dimensions of 13mm x 13mm.
  * Suitable for applications where higher reliability or higher operating temperatures are required.
- * Offers a more compact packaging option compared to larger CBGA or CQFP packages.
+ * Offers a more compact packaging option compared to larger CQFP packages.
  * Commonly used for FPGA families such as the Spartan-6 LX, Spartan-6 LXT,Spartan-6 FPGA.
  
 
