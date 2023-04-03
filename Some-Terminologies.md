@@ -75,3 +75,15 @@ FIFO means First In First Out and they are used all over the place in FPGA desig
 
 I/O (input/output) pins refer to the physical pins on the device that can be configured to either input or output digital signals. These pins are used to interface with external devices and are a critical component in any digital design.
 
+# Clock management
+Clock management in the Spartan-6 FPGA refers to the set of features and resources that are used to manage clock signals in a design.
+
+### Some of the key clock management resources in the Spartan-6 include:
+
+* **Digital Clock Managers (DCMs):** DCMs are used to generate and clean up clock signals. They can be used to adjust the phase and frequency of a clock signal, as well as to multiply or divide its frequency.
+
+* **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate a wide range of frequencies, and they can be programmed to tolerate variations in temperature, voltage, and other environmental factors.
+
+* **Clock Distribution Networks:** The Spartan-6 FPGA includes a sophisticated clock distribution network that can be used to distribute clock signals to different parts of the design. 
+
+* **Clock Resources:** The Spartan-6 FPGA includes a range of additional clock resources that can be used to manage clock signals, including clock dividers, clock buffers, and clock multiplexers.
