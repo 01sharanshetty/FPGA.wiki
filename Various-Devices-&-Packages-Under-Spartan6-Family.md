@@ -344,22 +344,12 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
  
 ## 2. CSG225
 
- * The CSG225 package is another package option for the Xilinx Spartan-6 FPGA family.
- * 225-pin ceramic ball grid array (CBGA) package.
+ * The CSG225 package has 225-pin ceramic ball grid array (CBGA) package.
  * Package dimensions of 17mm x 17mm.
- * Supports up to 203 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
- * Maximum of 113 user I/Os and 2 differential pairs for some Spartan-6 variants.
- * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
  * Suitable for applications where higher reliability or higher operating temperatures are required.
  * Offers a more compact packaging option compared to larger CBGA or CQFP packages.
- * Can be more challenging to solder and assemble than larger packages, and requires careful attention to thermal management during board layout and 
-  design.
- * Overall, the CSG225 package offers a trade-off between package size and maximum number of I/Os compared to other package options for the Spartan-6 
- FPGA family.
- * It provides improved thermal performance compared to plastic packages, but requires careful attention to thermal management during board design and 
-   assembly.
- *  As with other package options, it is important to carefully consider the package requirements and design constraints when selecting an FPGA for a 
-   given application.
+ * Commonly used for FPGA families such as the Spartan-6 LX, Spartan-6 LXT,Spartan-6 FPGA.
+ 
 
 ## 3. CSG324
   
