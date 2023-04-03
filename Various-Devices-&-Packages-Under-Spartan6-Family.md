@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/109358747/229487805-2e3dceed-7adb-432e-aee5-73080dc095e3.png)
 
 
-Devices are semiconductor devices that are based around a matrix of configurable logic blocks (CLBs) connected via programmable interconnects.
+In FPGA devices are semiconductor devices that are based around a matrix of configurable logic blocks (CLBs) connected via programmable interconnects.
  
   ![image](https://user-images.githubusercontent.com/109358747/229489446-651660ae-b399-478a-966c-3fbfe9ad3594.png)
 
