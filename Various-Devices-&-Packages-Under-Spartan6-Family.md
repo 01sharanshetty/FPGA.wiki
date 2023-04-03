@@ -1,4 +1,4 @@
-0## Available Devices
+## Available Devices
 
 
 | Serial Number | Device Name |
@@ -334,10 +334,11 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## Features
 
 ## 1. CPG196
-  * The CPG196 package is another package option for the Xilinx Spartan-6 FPGA family.
+
+  * The CPG196 package is one of the package option for the Xilinx Spartan-6 FPGA family.
   * Pitch (distance between adjacent pins) of 1.0mm
   * 196-pin ceramic quad flat pack (CQFP) package.
-  * Package dimensions of 28mm x 28mm.
+  * Has Package dimensions of 28mm x 28mm.
   * Supports up to 182 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
   * Maximum of 65 user I/Os and 2 differential pairs for some Spartan-6 variants.
   * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
@@ -388,15 +389,21 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 5. FTG256
 
+The FTG256 package is a 256-pin Fine-Pitch Thin Grid Array (TGA) package used for the XC6SLX25T and XC6SLX45 FPGAs. It has a 0.8mm pitch, which means that the distance between the center of adjacent pins is 0.8mm.
+
 Here are some of the key features and dimensions of the FTG256 package:
 
-  * This package has 256 pins arranged in a grid
-  * Pitch (distance between center of adjacent pins) of 0.8mm
-  * Has package dimension of 17mm x 17mm
-  * The FTG256 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
-  * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
-  *  When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability
-  * Used for the XC6SLX25T and XC6SLX45 FPGAs
+* Pin Count: 256 pins
+* Package Dimensions: 17mm x 17mm
+* Pitch: 0.8mm
+* Body Material: Molded Epoxy
+* Lead Material: Copper Alloy
+* RoHS Compliant: Yes
+* Thermal Resistance (θJA): 27°C/W
+
+The FTG256 package is a surface-mountable package with an array of pins arranged in a grid pattern. The package has a molded epoxy body and copper alloy leads. The thermal resistance (θJA) is 27°C/W, which means that for every watt of power dissipated by the device, the junction temperature will rise 27°C above the ambient temperature.
+
+The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing. When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability.
 
 ## 6. FGG484
 
@@ -429,11 +436,9 @@ The FGG484 package is widely used in various applications that require high pin 
   * It is used by Xilinx for some of its Virtex-6 FPGA devices. 
 
 ## 8. FBG900
- * The FBG900 package has 900 pins which is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
- * The pin pitch (distance between adjacent pins) for this package is typically 1.0 mm.
- * Has Package dimension of 31mm x 31mm.
-
- 
+ * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
+ * 900-ball BGA grid with a pitch of 1mm.
+ * 31 x 31 array of balls
  * 27mm x 27mm body size
  * Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
  * Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
@@ -444,9 +449,18 @@ The FGG484 package is widely used in various applications that require high pin 
  * Requires careful board layout and assembly to ensure proper thermal management and reliable operation of the FPGA
 
 ## 9. TQG144
- * This package refers to a quad flat no-lead (QFN), has 144 pins and arranged in 12 X 12 grid.
- * Pitch (Distance between adjacent pins) of 0.5mm
- * Has Package dimensions of 20mm x 20mm.
- * It is often used for small to large sized devices.
- * Provides a good balance between pin count, size and cost.
- * The TQG144 package is used for several members of the Xilinx Spartan-6 FPGA family, including the XC6SLX25, XC6SLX45, XC6SLX75, and XC6SLX100.
+ * The TQG144 package is another package option for the Xilinx Spartan-6 FPGA family.
+ * 144-pin thin quad flat pack (TQFP) package.
+ * Package dimensions of 20mm x 20mm.
+ * Supports up to 123 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
+ * Maximum of 46 user I/Os and 2 differential pairs for some Spartan-6 variants.
+ * Package material is plastic.
+ * Suitable for applications where lower power consumption or lower cost is a priority.
+ * Offers a more traditional packaging option compared to BGA packages, with a smaller footprint compared to larger CQFP or CBGA packages.
+ * Can be easier to solder and assemble than BGA packages, but requires careful attention to thermal management during board layout and design.
+ * Overall, the TQG144 package provides a more traditional packaging option compared to BGA packages like the FBG900, with a smaller footprint compared 
+ to larger CQFP or CBGA packages.
+ * It offers a trade-off between package size and maximum number of I/Os, and can be a good option for applications where lower power consumption or 
+ lower cost is a priority. 
+ * As with other package options, it is important to carefully consider the package requirements and design constraints when selecting an FPGA for a 
+  given application.
