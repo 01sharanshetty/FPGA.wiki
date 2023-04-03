@@ -1,7 +1,8 @@
 
-![FPGA-Architecture](https://user-images.githubusercontent.com/126483491/229416492-f2554647-f5d7-41fc-9652-9530e58195ea.png)
 
 ![image](https://user-images.githubusercontent.com/126483491/229493991-41a90ba9-488d-40a8-8cda-d2594e31a276.png)
+
+![FPGA-Architecture](https://user-images.githubusercontent.com/126483491/229416492-f2554647-f5d7-41fc-9652-9530e58195ea.png)
 
 
 <img src="https://user-images.githubusercontent.com/102989131/229052848-0dff8a74-905c-4da9-8972-408737b45278.png" height=500, width=500>
