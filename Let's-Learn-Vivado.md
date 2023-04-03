@@ -8,11 +8,13 @@ Vivado is a powerful and widely used tool for designing, synthesizing, simulatin
 
 *Automatically checks for the Syntax
 
-the syntax is correct so it is showing green square . If the Syntax is wrong then there will be a red square 
+ the syntax is correct so it is showing green square . If the Syntax is wrong then there will be a red square 
 
 <img src="https://user-images.githubusercontent.com/126846557/229414820-c5edcb53-6157-4343-8027-78cc5bb6f913.png">
 
-
+*You can create block design
+ 
+ [Click here for tutorials]() |
 
 Steps:
 
