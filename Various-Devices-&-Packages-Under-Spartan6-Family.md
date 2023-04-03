@@ -1,11 +1,11 @@
-## What are Packages?
+## DEVICES
+
+## What are Devices ?
 
 ![image](https://user-images.githubusercontent.com/109358747/229487805-2e3dceed-7adb-432e-aee5-73080dc095e3.png)
 
 
-  FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
-  The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
-
+Devices are semiconductor devices that are based around a matrix of configurable logic blocks (CLBs) connected via programmable interconnects.
  
   ![image](https://user-images.githubusercontent.com/109358747/229489446-651660ae-b399-478a-966c-3fbfe9ad3594.png)
 
@@ -335,6 +335,10 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## PACKAGES
 
 ## What are Packages?
+ 
+![image](https://user-images.githubusercontent.com/109358747/229494026-f7ef8461-0889-43cb-b59f-c353c02813ef.png)
+
+
 
   FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
   The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
