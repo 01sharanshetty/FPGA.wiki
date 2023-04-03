@@ -1,8 +1,13 @@
-What is Vivado?
+# What is Vivado?
 
 Vivado is a powerful and widely used tool for designing, synthesizing, simulating, and implementing digital circuits on FPGA.
 
-Advantage: It has System Verilog
+#  Advantage: 
+
+*It has System Verilog
+
+*Automatically checks for the Syntax
+
 
 Steps:
 
