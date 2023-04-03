@@ -104,7 +104,11 @@ Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight
 
 #  I/O Pins
 
-I/O (input/output) pins refer to the physical pins on the device that can be configured to either input or output digital signals. These pins are used to interface with external devices and are a critical component in any digital design.
+* I/O pins are physical connections on the device that are used to interface with the external world. 
+
+* These pins are used to provide input/output (I/O) functionality for the FPGA, allowing it to interact with other digital devices, sensors, or actuators.
+
+* The location of the I/O pins on the FPGA package depends on the specific package type selected. Typically, the I/O pins are arranged in a grid-like pattern around the periphery of the FPGA die.
 
 # Clock management
 Clock management in the Spartan-6 FPGA refers to the set of features and resources that are used to manage clock signals in a design.
