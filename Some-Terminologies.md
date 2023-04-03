@@ -8,6 +8,9 @@
 * Each CLB has 2 slices
 * These two slices do not have direct connections to each other, and each slice is organized as a column
 
+![image](https://user-images.githubusercontent.com/126483491/229470335-5ec3bb75-4d3e-484b-bf38-6261fc597598.png)
+
+
 
 # Logic cells
 
@@ -78,6 +81,17 @@ FIFO means First In First Out and they are used all over the place in FPGA desig
 * DSP slices are composed of configurable arithmetic logic units (ALUs) that can be programmed to perform complex math operations such as multiplication, addition, subtraction, and division on digital signals.
 * DSP slices are often used in applications that require digital signal processing, such as video and audio processing, wireless communication, radar, and medical imaging. They can also be used to implement other functions that require complex arithmetic operations, such as encryption and decryption.
 * The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
+
+Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight flip-flops. 
+
+![image](https://user-images.githubusercontent.com/126483491/229474754-8108051f-6fca-4664-8ebe-3b1f74edd32b.png)
+
+
+
+|SLICEM|SLICEL|SLICEX|
+|------|------|------|
+|      |      |      |
+|      |      |      |
 
 
 #  I/O Pins
