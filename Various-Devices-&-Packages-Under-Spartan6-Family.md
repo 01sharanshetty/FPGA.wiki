@@ -420,4 +420,4 @@ Here are some of the key features and dimensions of the FGG484 package:
  * The package has a square shape with dimensions of approximately 14mm x 14mm.
  * It is often used for small to large sized devices.
  * It provides a good balance between pin count, size and cost.
- * The TQG144 package is available for several members of the family, including the XC6SLX25, XC6SLX45, XC6SLX75, and XC6SLX100.
+ * The TQG144 package is used for several members of the Xilinx Spartan-6 FPGA family, including the XC6SLX25, XC6SLX45, XC6SLX75, and XC6SLX100.
