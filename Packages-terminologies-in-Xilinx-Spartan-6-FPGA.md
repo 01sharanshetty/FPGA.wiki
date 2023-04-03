@@ -45,7 +45,8 @@ For example, "L" means that the package installation height L is "1.20mm < L ≤
 ### Difference between "SOP" and "QFP"
 
 The package name changes depending on whether the gull wing (L-shaped) leads exit from two sides or four sides of the package.
-* **Leads coming out of two sides: Small Outline Package (SOP)**
+
+### Leads coming out of two sides: Small Outline Package (SOP)
 
 <img src="https://user-images.githubusercontent.com/102989131/229580074-5209d27e-0b6a-4525-b053-554364a88c31.png" height=500, width=700>
 
@@ -61,7 +62,7 @@ For example, "L" means that the package installation height L is "1.20mm<L≤1.7
 
 ### Difference between "QFP", "QFJ", and "QFN"
 
-* **J-shaped lead: Quad Flat J-leaded package (QFJ)**
+### J-shaped lead: Quad Flat J-leaded package (QFJ)
 
 <img src="https://user-images.githubusercontent.com/102989131/229583865-5794ccc1-dade-4f03-abfe-b5af28dd00a0.png" height=500, width=700>
 
@@ -91,7 +92,7 @@ Also, the "package material" is changed by adding an English letter in front of 
 5. **CLCC** (Ceramic Lead Chip Carrier)  is a J-leaded package with package leads coming out of the four sides of the package.
 
 
-* **Electrode pad: Quad Flat Non-leaded package (QFN)**
+### Electrode pad: Quad Flat Non-leaded package (QFN)
 
 <img src="https://user-images.githubusercontent.com/102989131/229588300-589ad983-39e4-4d9c-ad5c-825628dbdb94.png" height=500, width=700>
 
@@ -104,7 +105,9 @@ The "package mounting height", "package material", etc. change depending on the 
 For example, "L" means that the package installation height L is "1.20mm<L≤1.70mm". Therefore, "LQFN" with "L" in front of QFN means QFN with a package installation height of "1.20mm<L≤1.70mm".
 
  
+## types of QFP
 
+## why packages are square shaped
 
 
 
