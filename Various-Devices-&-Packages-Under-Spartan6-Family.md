@@ -335,7 +335,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 1. CPG196
 
-  * The CPG196 package is one of the package option for the Xilinx Spartan-6 FPGA family.
+  * This package has 196 pins arranged in a ball grid
   * Pitch (distance between adjacent pins) of 1.0mm
   * 196-pin ceramic quad flat pack (CQFP) package.
   * Has Package dimensions of 28mm x 28mm.
