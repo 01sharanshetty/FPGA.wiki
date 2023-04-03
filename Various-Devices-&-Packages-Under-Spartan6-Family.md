@@ -440,7 +440,7 @@ Here are some of the key features and dimensions of the FGG484 package:
  * Pitch (distance between adjacent pins) of 1.0mm
  * Has package dimension of 31mm x 31mm.
  * The package provides a high pin count and high I/O bandwidth. 
- * Commonly used for FPGA families such as the Xilinx Virtex-7,Xilinx Kintex-7,Xilinx Zynq-7000,Altera Stratix V,Altera Arria V,spatan-6.
+ * Commonly used for FPGA families such as the Xilinx Virtex-7,Xilinx Zynq-7000,spatan-6.
 
 
 
