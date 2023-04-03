@@ -19,7 +19,7 @@ A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It con
 
 ## Slice
 
-A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a 4-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 4 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible, and can be cascaded to create complex logic functions.
+A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a 4-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 4 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible and can be cascaded to create complex logic functions.
 
 
 Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight flip-flops. 
@@ -64,18 +64,21 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 
 * DSP48 (Digital Signal Processing 48-bit) is a dedicated hardware block in Xilinx Spartan-6 FPGAs that is optimized for implementing digital signal processing functions. 
 * It consists of two 25-bit multipliers, an adder/subtractor, and a 48-bit accumulator, as well as a range of other supporting features.
-* DSP48 blocks can be used to implement a wide range of digital signal processing functions, including finite impulse response (FIR) filters, infinite impulse response (IIR) filters, fast Fourier transforms (FFT) etc.
+* DSP48 blocks can be used to implement a wide range of digital signal processing functions, including finite impulse response (FIR) filters, infinite impulse response (IIR) filters, fast Fourier transforms (FFT), etc.
 * One of the key advantages of using DSP48 blocks in Spartan-6 FPGAs is their performance and efficiency.  
 * The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
 
 
-#  I/O Pins
+#  I/O Blocks
 
-* I/O pins are physical connections on the device that are used to interface with the external world. 
+* I/O Blocks (IOBs) are a type of programmable logic block that handles input and output operations. 
+* They provide the interface between the programmable logic and the package pins, allowing the FPGA to communicate with the outside world.
 * These pins are used to provide input/output (I/O) functionality for the FPGA, allowing it to interact with other digital devices, sensors, or actuators.
 * The location of the I/O pins on the FPGA package depends on the specific package type selected. Typically, the I/O pins are arranged in a grid-like pattern around the periphery of the FPGA die.
 
+
 # Clock management Tile (CMT)
+
 Clock management in the Spartan-6 FPGA refers to the set of features and resources that are used to manage clock signals in a design.
 
 ### Some of the key clock management resources in the Spartan-6
@@ -85,11 +88,11 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 ![image](https://user-images.githubusercontent.com/126483491/229482567-102fb953-a7e3-43da-833b-1212db25eb33.png)
 
 
-* **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate high-frequency clock signals from a lower frequency input clock.
+* **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate high-frequency clock signals from a lower-frequency input clock.
 
 * **Input Delay Blocks (IDELAYs):** IDELAYs are used to adjust the phase of incoming clock signals in order to meet timing requirements. They can be used to align multiple clock domains or compensate for skew between different parts of the design.
 
-* **Output Delay Blocks (ODELAYs):** ODELAYs are used to adjust the phase of outgoing clock signals in order to meet timing requirements. They can be used to align clock signals with data signals or compensate for delay through the design.
+* **Output Delay Blocks (ODELAYs):** ODELAYs are used to adjust the phase of outgoing clock signals in order to meet timing requirements. They can be used to align clock signals with data signals or compensate for delays throughout the design.
 
 ![image](https://user-images.githubusercontent.com/126483491/229488774-ec7f55fe-2599-4b19-b5ba-4f97415bb237.png)
 
@@ -110,7 +113,5 @@ The Spartan-6 FPGA includes a range of power management features, including cloc
 ![image](https://user-images.githubusercontent.com/126483491/229486282-9af1fbf5-d326-45fa-abfd-8be1644d4753.png)
 
 
-* **Dynamic voltage scaling:** Dynamic voltage scaling (DVS) is a power management technique used in Spartan-6 FPGAs to adjust the voltage supply to the FPGA in real-time, based on the operational requirements of the design. By reducing the supply voltage to the FPGA during periods of low activity, designers can significantly reduce the power consumption of the FPGA.
-
-In Spartan-6 FPGAs, dynamic voltage scaling is implemented using a voltage regulator that can adjust the supply voltage to the FPGA in real-time. The voltage regulator is typically controlled by a feedback loop that monitors the activity level of the FPGA and adjusts the supply voltage accordingly.
+* **Dynamic voltage scaling:** Dynamic voltage scaling (DVS) is a power management technique used in Spartan-6 FPGAs to adjust the voltage supply to the FPGA in real time, based on the operational requirements of the design. By reducing the supply voltage to the FPGA during periods of low activity, designers can significantly reduce the power consumption of the FPGA. In Spartan-6 FPGAs, dynamic voltage scaling is implemented using a real-time voltage regulator that can adjust the supply voltage to the FPGA.
 
