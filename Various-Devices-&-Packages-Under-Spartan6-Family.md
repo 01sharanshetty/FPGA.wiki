@@ -7,7 +7,7 @@
   The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
 
  
-![image](https://user-images.githubusercontent.com/109358747/229488938-b09b569a-23c7-431c-845a-2f624065fd6f.png)
+  ![image](https://user-images.githubusercontent.com/109358747/229489446-651660ae-b399-478a-966c-3fbfe9ad3594.png)
 
 
 
@@ -338,6 +338,9 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
   FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
   The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
+
+![image](https://user-images.githubusercontent.com/109358747/229493237-82b7accb-e9bf-4965-ba5a-640fc673e588.png)
+
 
 ## Available Packages
 
