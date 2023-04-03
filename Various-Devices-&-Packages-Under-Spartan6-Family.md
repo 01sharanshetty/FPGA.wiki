@@ -416,7 +416,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 
 * This surface mountable package has 484 pins arranged in a grid
 * Pitch (distance between center of adjacent pins) of 1.0mm
-* Package Dimensions of 27mm x 27mm
+* Package Dimensions of 23mm x 23mm
 * The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
 * Used for the XC6SLX45 FPGA and Spartan-6.
 * The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing.
@@ -429,6 +429,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 
   * The FGG676 package has 676 pins which is a grid array package.
   * The pin pitch (distance between adjacent pins) for this package is typically 1.0 mm.
+  * Has package dimension of 27mm x 27mm.
   * It is used for both smaller and larger FPGA devices.
   * Provides a high pin count for complex FPGA designs
   * It is used by Xilinx for some of its Virtex-6 FPGA devices and spartan-6. 
@@ -437,7 +438,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 
  * The FBG900 package has 900 pins which is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  * Pitch (distance between adjacent pins) of 1.0mm
- * Has package dimension of 27mm x 27mm.
+ * Has package dimension of 31mm x 31mm.
  * The package provides a high pin count and high I/O bandwidth. 
  * Commonly used for FPGA families such as the Xilinx Virtex-7,Xilinx Kintex-7,Xilinx Zynq-7000,Altera Stratix V,Altera Arria V,spatan-6.
 
@@ -448,7 +449,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 
  * This package refers to quad flat no-lead (QFN) package with 144 pins.
  * Pitch (distance between the centers of adjacent pins) is 0.5mm.
- * The package has a square shape with dimensions of approximately 14mm x 14mm.
+ * The package has a square shape with dimensions of approximately 22mm x 22mm.
  * It is often used for small to large sized devices.
  * It provides a good balance between pin count, size and cost.
  * The TQG144 package is used for several members of the Xilinx Spartan-6 FPGA family, including the XC6SLX25, XC6SLX45, XC6SLX75, and XC6SLX100.
