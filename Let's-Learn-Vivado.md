@@ -4,17 +4,18 @@ Vivado is a powerful and widely used tool for designing, synthesizing, simulatin
 
 ## Advantage: 
 
-*It has System Verilog
+a)It has System Verilog
 
-*Automatically checks for the Syntax
+b)Automatically checks for the Syntax
 
  the syntax is correct so it is showing green square . If the Syntax is wrong then there will be a red square 
 
 <img src="https://user-images.githubusercontent.com/126846557/229414820-c5edcb53-6157-4343-8027-78cc5bb6f913.png">
 
-*You can create block design
+
+c)You can create block design
  
- [Click here for tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado#how-to-create-a-block-design) |
+ [Click here for tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado#how-to-create-a-block-design)
 
 Steps:
 
