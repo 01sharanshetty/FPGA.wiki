@@ -1,4 +1,4 @@
-## Available Devices
+0## Available Devices
 
 
 | Serial Number | Device Name |
@@ -444,7 +444,7 @@ The FGG484 package is widely used in various applications that require high pin 
  * Requires careful board layout and assembly to ensure proper thermal management and reliable operation of the FPGA
 
 ## 9. TQG144
- * This package refers to a quad flat no-lead (QFN) and has 144 pins.
+ * This package refers to a quad flat no-lead (QFN), has 144 pins and arranged in 12 X 12 grid.
  * Pitch (Distance between adjacent pins) of 0.5mm
  * Has Package dimensions of 20mm x 20mm.
  * It is often used for small to large sized devices.
