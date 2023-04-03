@@ -7,7 +7,7 @@ There are three basic building blocks of digital logic:
 * Slices
 * Logic Cells.
 
-# CLB (Configurable Logic Block) 
+## CLB (Configurable Logic Block) 
 
 A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It contains multiple Slices, along with other components such as Carry Logic and Block RAM. A CLB can implement more complex and larger functions than a Slice or Logic Cell.
 
@@ -25,7 +25,7 @@ A Slice is a smaller building block of digital logic that is contained within a 
 
 
 
-# Logic cells
+## Logic cells
 
 A Logic Cell is a basic building block of digital logic that can be implemented using a variety of technologies, including LUTs, Multiplexers, Flip-Flops, and other components. Logic Cells can be used to implement a wide range of digital functions, including combinatorial and sequential logic. In Spartan-6 FPGAs, Logic Cells are typically used to implement small and simple functions
 
@@ -33,7 +33,7 @@ A Logic Cell is a basic building block of digital logic that can be implemented 
 ![image](https://user-images.githubusercontent.com/126483491/228763693-46479ac1-7e68-49e3-be3d-8e0ab8254e8f.png)
 
 
-## Difference between CLB, Slice and Logic cells
+## Difference between CLB, Slice & Logic cells
 
 The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs are their size and the complexity of the functions they can implement. CLBs are the largest and most complex building blocks, while Slices are smaller and more flexible, and Logic Cells are the smallest and simplest building blocks.
 
