@@ -87,3 +87,16 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 * **Clock Distribution Networks:** The Spartan-6 FPGA includes a sophisticated clock distribution network that can be used to distribute clock signals to different parts of the design. 
 
 * **Clock Resources:** The Spartan-6 FPGA includes a range of additional clock resources that can be used to manage clock signals, including clock dividers, clock buffers, and clock multiplexers.
+
+# Power Management
+
+The Spartan-6 FPGA includes a range of power management features, including clock gating, power gating, and dynamic voltage scaling. These features allow the device to reduce power consumption when certain parts of the design are not being used or when the device is operating at a lower performance level.
+
+* **Clock gating:** Clock gating is a technique used to reduce power consumption in digital circuits by disabling the clock signal to parts of the circuit that are not currently being used. In clock gating, a control signal is used to enable or disable the clock signal to specific parts of the circuit. By disabling the clock signal to unused parts of the circuit, the power consumption of the circuit is reduced.
+
+* **Power gating:**  Power gating is a power management technique used to reduce power consumption by selectively shutting down power to parts of the FPGA that are not currently being used. The power gating feature in Spartan-6 FPGAs is implemented using a power gate transistor that is added to the power supply path of the circuit. When a logic slice, block RAM, or DSP slice is not in use, the power gate transistor is turned off, cutting off the power supply to that part of the circuit.
+
+* **Dynamic voltage scaling:** Dynamic voltage scaling (DVS) is a power management technique used in Spartan-6 FPGAs to adjust the voltage supply to the FPGA in real-time, based on the operational requirements of the design. By reducing the supply voltage to the FPGA during periods of low activity, designers can significantly reduce the power consumption of the FPGA.
+
+In Spartan-6 FPGAs, dynamic voltage scaling is implemented using a voltage regulator that can adjust the supply voltage to the FPGA in real-time. The voltage regulator is typically controlled by a feedback loop that monitors the activity level of the FPGA and adjusts the supply voltage accordingly.
+
