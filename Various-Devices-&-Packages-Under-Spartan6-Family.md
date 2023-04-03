@@ -335,9 +335,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 1. CPG196
 
-  * This package has 196 pins arranged in a ball grid
+  * This package has 196-pin ceramic quad flat pack (CQFP) package.
   * Pitch (distance between adjacent pins) of 1.0mm
-  * 196-pin ceramic quad flat pack (CQFP) package.
   * Has Package dimensions of 28mm x 28mm.
   * Supports up to 182 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
   * Maximum of 65 user I/Os and 2 differential pairs for some Spartan-6 variants.
