@@ -1,4 +1,10 @@
 
+![FPGA-Architecture](https://user-images.githubusercontent.com/126483491/229416492-f2554647-f5d7-41fc-9652-9530e58195ea.png)
+
+
+Each CLB has 2 slices
+![image](https://user-images.githubusercontent.com/126483491/229416358-77c02217-eb0b-499f-ba1f-dcf1e217438f.png)
+
 
 # Logic cells
 
