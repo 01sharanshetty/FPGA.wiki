@@ -150,47 +150,13 @@ Simulation Source is where you write testbench.
 <img src="https://user-images.githubusercontent.com/126846557/228429257-d6297a9f-8f90-4d43-b8c6-3ca97b4775c0.png">
 
 
+## How to create a block design??
 
+<img src="https://user-images.githubusercontent.com/126846557/229492547-f2b4714a-44f4-4453-93ff-b18450b5bf06.png">
 
+<img src="https://user-images.githubusercontent.com/126846557/229492573-0f7ab4b8-df7f-4bed-8ab6-413c37b3258c.png">
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img src="https://user-images.githubusercontent.com/126846557/229492604-4a5e4d1f-23d3-4f0e-96e9-7ba34849cf5c.png">
 
 
 
