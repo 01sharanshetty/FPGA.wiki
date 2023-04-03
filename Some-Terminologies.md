@@ -87,6 +87,11 @@ Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight
 ![image](https://user-images.githubusercontent.com/126483491/229474754-8108051f-6fca-4664-8ebe-3b1f74edd32b.png)
 
 
+6-input LUT can be two 5-input LUTs with common inputs
+
+![image](https://user-images.githubusercontent.com/126483491/229477141-cdb74793-49e2-4e1e-9fda-1bda0b8ae117.png)
+
+
 
 |SLICEM|SLICEL|SLICEX|
 |------|------|------|
