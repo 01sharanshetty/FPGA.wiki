@@ -403,7 +403,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## 5. FTG256
 
   * This package has 256 pins arranged in a grid
-  * Pitch (distance between center of adjacent pins) of 0.8mm
+  * Pitch (distance between center of adjacent pins) of 1.0mm
   * Package dimension of 17mm x 17mm
   * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, 
     computing, and video processing
