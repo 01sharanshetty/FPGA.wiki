@@ -123,7 +123,22 @@ This will open up a new window called iMPACT
 
 Double click on Boundary scan.
 
-![image](https://user-images.githubusercontent.com/107136628/229364139-05b0c379-176f-4bd3-afd8-20f26a900feb.png)
+![boundaryscan](https://user-images.githubusercontent.com/107136628/229412261-18e8cd9d-045f-47d9-9903-262417fe69b4.jpg)
+
+Right click and select Initialize Chain. This can be done using Ctrl+I as well.
+
+![initiate-chain](https://user-images.githubusercontent.com/107136628/229412694-74d5c520-076a-4139-868e-b566bd79087e.jpg)
+
+Now select the bitstream file. This will have an extension .bit and will be in the project directory.
+
+![bitfile](https://user-images.githubusercontent.com/107136628/229413685-76d01682-10aa-4514-9129-dfe7ef71495e.jpg)
+
+Now a new window will pop up asking "Do you want to attach an SPI or BPI PROM to this device?" click on No here.
+
+![flash](https://user-images.githubusercontent.com/107136628/229414052-077fadcc-8cd7-4f50-9084-708af83267d9.jpg)
+
+
+
 
 
 
