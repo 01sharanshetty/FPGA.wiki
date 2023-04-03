@@ -338,10 +338,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * This package has 196-pin ceramic quad flat pack (CQFP) package.
   * Pitch (distance between adjacent pins) of 1.0mm
   * Has Package dimensions of 28mm x 28mm.
-  * Supports up to 182 user I/Os and 4 differential pairs, depending on the Spartan-6 device variant used.
-  * Maximum of 65 user I/Os and 2 differential pairs for some Spartan-6 variants.
-  * Package material is ceramic, which provides improved thermal performance compared to plastic packages.
   * Suitable for applications where higher reliability or higher operating temperatures are required.
+  
   * Offers a more traditional packaging option compared to BGA packages.
   * Can be easier to solder and assemble than BGA packages, but requires careful attention to thermal management during board layout and design.
   * Overall, the CPG196 package offers a different set of trade-offs compared to the BGA packages like the FBG900. 
