@@ -116,6 +116,13 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 
 * **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate a wide range of frequencies, and they can be programmed to tolerate variations in temperature, voltage, and other environmental factors.
 
+* Input Delay Blocks (IDELAYs): IDELAYs are used to adjust the phase of incoming clock signals in order to meet timing requirements. They can be used to align multiple clock domains or compensate for skew between different parts of the design.
+
+* Output Delay Blocks (ODELAYs): ODELAYs are used to adjust the phase of outgoing clock signals in order to meet timing requirements. They can be used to align clock signals with data signals or compensate for delay through the design.
+
+![image](https://user-images.githubusercontent.com/126483491/229488774-ec7f55fe-2599-4b19-b5ba-4f97415bb237.png)
+
+
 
 
 # Power Management
@@ -124,7 +131,13 @@ The Spartan-6 FPGA includes a range of power management features, including cloc
 
 * **Clock gating:** Clock gating is a technique used to reduce power consumption in digital circuits by disabling the clock signal to parts of the circuit that are not currently being used. In clock gating, a control signal is used to enable or disable the clock signal to specific parts of the circuit. By disabling the clock signal to unused parts of the circuit, the power consumption of the circuit is reduced.
 
+![image](https://user-images.githubusercontent.com/126483491/229484835-94757e67-cd93-4063-832a-7ee435b8574a.png)
+
+
 * **Power gating:**  Power gating is a power management technique used to reduce power consumption by selectively shutting down power to parts of the FPGA that are not currently being used. The power gating feature in Spartan-6 FPGAs is implemented using a power gate transistor that is added to the power supply path of the circuit. When a logic slice, block RAM, or DSP slice is not in use, the power gate transistor is turned off, cutting off the power supply to that part of the circuit.
+
+![image](https://user-images.githubusercontent.com/126483491/229486282-9af1fbf5-d326-45fa-abfd-8be1644d4753.png)
+
 
 * **Dynamic voltage scaling:** Dynamic voltage scaling (DVS) is a power management technique used in Spartan-6 FPGAs to adjust the voltage supply to the FPGA in real-time, based on the operational requirements of the design. By reducing the supply voltage to the FPGA during periods of low activity, designers can significantly reduce the power consumption of the FPGA.
 
