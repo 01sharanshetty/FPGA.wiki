@@ -21,7 +21,18 @@ A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It con
 
 A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a 4-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 4 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible, and can be cascaded to create complex logic functions.
 
-![image](https://user-images.githubusercontent.com/126483491/229470335-5ec3bb75-4d3e-484b-bf38-6261fc597598.png)
+
+Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight flip-flops. 
+
+![image](https://user-images.githubusercontent.com/126483491/229474754-8108051f-6fca-4664-8ebe-3b1f74edd32b.png)
+
+
+6-input LUT can be two 5-input LUTs with common inputs
+
+![image](https://user-images.githubusercontent.com/126483491/229477141-cdb74793-49e2-4e1e-9fda-1bda0b8ae117.png)
+
+![image](https://user-images.githubusercontent.com/126483491/229479312-6c7924f1-6f68-4689-9ba9-9b923a1bd1aa.png)
+
 
 
 
@@ -49,42 +60,22 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 
 
 
-# DSP slices (Digital Signal Processing slices)
+# DSP48 (Digital Signal Processing 48-bit)
 
 * DSP48 (Digital Signal Processing 48-bit) is a dedicated hardware block in Xilinx Spartan-6 FPGAs that is optimized for implementing digital signal processing functions. 
 * It consists of two 25-bit multipliers, an adder/subtractor, and a 48-bit accumulator, as well as a range of other supporting features.
 * DSP48 blocks can be used to implement a wide range of digital signal processing functions, including finite impulse response (FIR) filters, infinite impulse response (IIR) filters, fast Fourier transforms (FFT) etc.
-* One of the key advantages of using DSP48 blocks in Spartan-6 FPGAs is their performance and efficiency. 
-* DSP48 blocks are designed to operate at high clock frequencies, with latencies as low as one clock cycle. 
+* One of the key advantages of using DSP48 blocks in Spartan-6 FPGAs is their performance and efficiency.  
 * The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
-
-Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight flip-flops. 
-
-![image](https://user-images.githubusercontent.com/126483491/229474754-8108051f-6fca-4664-8ebe-3b1f74edd32b.png)
-
-
-6-input LUT can be two 5-input LUTs with common inputs
-
-![image](https://user-images.githubusercontent.com/126483491/229477141-cdb74793-49e2-4e1e-9fda-1bda0b8ae117.png)
-
-![image](https://user-images.githubusercontent.com/126483491/229479312-6c7924f1-6f68-4689-9ba9-9b923a1bd1aa.png)
-
-
-|SLICEM|SLICEL|SLICEX|
-|------|------|------|
-|      |      |      |
-|      |      |      |
 
 
 #  I/O Pins
 
 * I/O pins are physical connections on the device that are used to interface with the external world. 
-
 * These pins are used to provide input/output (I/O) functionality for the FPGA, allowing it to interact with other digital devices, sensors, or actuators.
-
 * The location of the I/O pins on the FPGA package depends on the specific package type selected. Typically, the I/O pins are arranged in a grid-like pattern around the periphery of the FPGA die.
 
-# Clock management
+# Clock management Tile (CMT)
 Clock management in the Spartan-6 FPGA refers to the set of features and resources that are used to manage clock signals in a design.
 
 ### Some of the key clock management resources in the Spartan-6
@@ -94,7 +85,7 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 ![image](https://user-images.githubusercontent.com/126483491/229482567-102fb953-a7e3-43da-833b-1212db25eb33.png)
 
 
-* **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate a wide range of frequencies, and they can be programmed to tolerate variations in temperature, voltage, and other environmental factors.
+* **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate high-frequency clock signals from a lower frequency input clock.
 
 * **Input Delay Blocks (IDELAYs):** IDELAYs are used to adjust the phase of incoming clock signals in order to meet timing requirements. They can be used to align multiple clock domains or compensate for skew between different parts of the design.
 
