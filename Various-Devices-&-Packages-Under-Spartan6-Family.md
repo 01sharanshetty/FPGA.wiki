@@ -388,21 +388,15 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 5. FTG256
 
-The FTG256 package is a 256-pin Fine-Pitch Thin Grid Array (TGA) package used for the XC6SLX25T and XC6SLX45 FPGAs. It has a 0.8mm pitch, which means that the distance between the center of adjacent pins is 0.8mm.
-
 Here are some of the key features and dimensions of the FTG256 package:
 
-* Pin Count: 256 pins
-* Package Dimensions: 17mm x 17mm
-* Pitch: 0.8mm
-* Body Material: Molded Epoxy
-* Lead Material: Copper Alloy
-* RoHS Compliant: Yes
-* Thermal Resistance (θJA): 27°C/W
-
-The FTG256 package is a surface-mountable package with an array of pins arranged in a grid pattern. The package has a molded epoxy body and copper alloy leads. The thermal resistance (θJA) is 27°C/W, which means that for every watt of power dissipated by the device, the junction temperature will rise 27°C above the ambient temperature.
-
-The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing. When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability.
+  * This package has 256 pins arranged in a grid
+  * Pitch (distance between center of adjacent pins) of 0.8mm
+  * Has package dimension of 17mm x 17mm
+  * The FTG256 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
+  * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
+  *  When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability
+  * Used for the XC6SLX25T and XC6SLX45 FPGAs
 
 ## 6. FGG484
 
