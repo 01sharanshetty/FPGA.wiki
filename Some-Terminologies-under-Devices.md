@@ -41,40 +41,13 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 # Block RAM
 
 * Block RAMs (or BRAM) stands for Block Random Access Memory
-* Block RAMs are used for storing large amounts of data inside of your FPGA
-* There are four commonly identified components on an FPGA datasheet. They are:
-  1. Flip-Flops
-  2. Look-Up Tables
-  3. Block RAM
-  4. Digital Signal Processors (DSPs)
-* Block RAM is one of them
+* Block RAM is a dedicated memory resource that can be used to store large amounts of data inside FPGA
+* Block RAMs can be used in a variety of applications, including as data buffers, lookup tables, and frame buffers. 
+* They offer fast access times and low power consumption, making them a popular choice for many FPGA designs.
 * Usually the bigger and more expensive the FPGA, the more Block RAM it will have on it
 * Each FPGA has a different amount of Block RAM, so depending on our application we may need more or less Block RAM. 
 
 
-## Different BRAM Configurations
-
-### 1. Single Port BRAM Configuration
-
-The Single Port Block RAM configuration is useful when there is just one interface that needs to retrieve data. This is the simplest configuration
-One example would be storing Read-Only Data that is written to a fixed value when the FPGA is programmed.
-
-![image](https://user-images.githubusercontent.com/126483491/228814246-0b55b6e3-9dce-4e5e-8323-431155cbc238.png)
-
-
-
-### 2. Dual Port BRAM Configuration
-
-The Dual Port Block RAM (or DPRAM) configuration behaves exactly the same way as the single port configuration, except you have another port available for reading and writing data. Both Port A and Port B behave exactly the same. Port A can perform a read on Address 0 on the same clock cycle that Port B is writing to address 200. Therefore a DPRAM is able to perform a write on one address while reading from a completely different address.
-
-![image](https://user-images.githubusercontent.com/126483491/228814158-02699513-f434-4c68-852b-2b9bdb3636c6.png)
-
-
-### 3. FIFO BRAM Configuration
-
-FIFO means First In First Out and they are used all over the place in FPGA design. Any time you need to buffer some data between two interfaces you’ll use a FIFO. Or if you want to cross clock domains, or if you want to buffer a row of image data and manipulate it, or if you want to send data off-chip to a DDR memory, these all require the use of a Block RAM FIFO.
-
-![image](https://user-images.githubusercontent.com/126483491/228819205-03de837f-66b2-4642-b9f3-cf199ff06181.png)
 
 # DSP slices (Digital Signal Processing slices)
 
