@@ -357,7 +357,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Has Package dimensions of 28mm x 28mm.
   * Suitable for applications where higher reliability or higher operating temperatures are required.
   * Offers a more traditional packaging option compared to BGA packages.
-  * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7,Xilinx Zynq-7000.
+  * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7,Xilinx Zynq-7000,Spartan-6.
  
 ## 2. CSG225
 
@@ -384,7 +384,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Has package dimension of 27mm x 27mm
   * It is often used for larger devices than the CSG324 package
   * Provides a higher pin count for more complex designs
-  * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7
+  * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, Spartan-6 and Artix-7
 
 ## 5. FTG256
 
@@ -405,7 +405,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 * Package Dimensions of 27mm x 27mm
 * The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
 * Used for the XC6SLX45 FPGA
-* The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
+* The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing.
 
 
 
@@ -417,7 +417,7 @@ Here are some of the key features and dimensions of the FGG484 package:
   * The pin pitch (distance between adjacent pins) for this package is typically 1.0 mm.
   * It is used for both smaller and larger FPGA devices.
   * Provides a high pin count for complex FPGA designs
-  * It is used by Xilinx for some of its Virtex-6 FPGA devices. 
+  * It is used by Xilinx for some of its Virtex-6 FPGA devices and spartan-6. 
 
 ## 8. FBG900
 
@@ -425,7 +425,7 @@ Here are some of the key features and dimensions of the FGG484 package:
  * Pitch (distance between adjacent pins) of 1.0mm
  * Has package dimension of 27mm x 27mm.
  * The package provides a high pin count and high I/O bandwidth. 
- * Commonly used for FPGA families such as the Xilinx Virtex-7,Xilinx Kintex-7,Xilinx Zynq-7000,Altera Stratix V,Altera Arria V.
+ * Commonly used for FPGA families such as the Xilinx Virtex-7,Xilinx Kintex-7,Xilinx Zynq-7000,Altera Stratix V,Altera Arria V,spatan-6.
 
 
 
