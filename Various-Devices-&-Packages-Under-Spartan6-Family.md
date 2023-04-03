@@ -332,6 +332,12 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 **Power Consumption:** The XC6SLX150T FPGA has a typical power consumption of 1.1W at 100MHz, but the actual power consumption will depend on the specific application and configuration of the FPGA.
 
 
+## PACKAGES
+
+## What are Packages?
+
+  FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
+  The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
 
 ## Available Packages
 
