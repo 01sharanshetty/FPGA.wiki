@@ -137,6 +137,18 @@ Now a new window will pop up asking "Do you want to attach an SPI or BPI PROM to
 
 ![flash](https://user-images.githubusercontent.com/107136628/229414052-077fadcc-8cd7-4f50-9084-708af83267d9.jpg)
 
+Now a new pop up will open named Device Programming Properties. Click on Ok.
+
+![verify](https://user-images.githubusercontent.com/107136628/229414453-c3661667-2925-40fa-8929-44c3d98480b1.jpg)
+
+Once the previous step is done Right click and select program.
+
+![program](https://user-images.githubusercontent.com/107136628/229414673-1578cb94-6dd0-466a-beaa-865de65601b8.jpg)
+
+You should now receive a "Program Succeeded" message as below. 
+
+![ucess](https://user-images.githubusercontent.com/107136628/229415151-f800f419-929d-44b1-b702-a9ccfe265cfb.jpg)
+
 
 
 
