@@ -423,7 +423,7 @@ Here are some of the key features and dimensions of the FGG484 package:
   * It is used by Xilinx for some of its Virtex-6 FPGA devices. 
 
 ## 8. FBG900
- * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
+ * The FBG900 package has 900 pins which is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  * Pitch (distance between adjacent pins) of 1.0mm
  * Has package dimension of 27mm x 27mm.
  * The package provides a high pin count and high I/O bandwidth. 
