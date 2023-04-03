@@ -91,6 +91,7 @@ Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight
 
 ![image](https://user-images.githubusercontent.com/126483491/229477141-cdb74793-49e2-4e1e-9fda-1bda0b8ae117.png)
 
+![image](https://user-images.githubusercontent.com/126483491/229479312-6c7924f1-6f68-4689-9ba9-9b923a1bd1aa.png)
 
 
 |SLICEM|SLICEL|SLICEX|
@@ -110,11 +111,12 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 
 * **Digital Clock Managers (DCMs):** DCMs are used to generate and clean up clock signals. They can be used to adjust the phase and frequency of a clock signal, as well as to multiply or divide its frequency.
 
+![image](https://user-images.githubusercontent.com/126483491/229482567-102fb953-a7e3-43da-833b-1212db25eb33.png)
+
+
 * **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate a wide range of frequencies, and they can be programmed to tolerate variations in temperature, voltage, and other environmental factors.
 
-* **Clock Distribution Networks:** The Spartan-6 FPGA includes a sophisticated clock distribution network that can be used to distribute clock signals to different parts of the design. 
 
-* **Clock Resources:** The Spartan-6 FPGA includes a range of additional clock resources that can be used to manage clock signals, including clock dividers, clock buffers, and clock multiplexers.
 
 # Power Management
 
