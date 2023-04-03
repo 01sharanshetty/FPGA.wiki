@@ -394,10 +394,10 @@ Here are some of the key features and dimensions of the FTG256 package:
   * This package has 256 pins arranged in a grid
   * Pitch (distance between center of adjacent pins) of 0.8mm
   * Package dimension of 17mm x 17mm
-  * Used for the XC6SLX25T and XC6SLX45 FPGAs
+  * The FTG256 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
   * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
   *  When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability
-
+  * Used for the XC6SLX25T and XC6SLX45 FPGAs
 
 ## 6. FGG484
 
@@ -408,6 +408,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 * This surface mountable package has 484 pins arranged in a grid
 * Pitch (distance between center of adjacent pins) of 1.0mm
 * Package Dimensions of 27mm x 27mm
+* The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
 * Used for the XC6SLX45 FPGA
 * The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
 
@@ -426,7 +427,9 @@ Here are some of the key features and dimensions of the FGG484 package:
 ## 8. FBG900
  * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  * Pitch (distance between adjacent pins) of 1.0mm
- * Has package dimension of 27mm x 27mm
+ * Has package dimension of 27mm x 27mm.
+ * The package provides a high pin count and high I/O bandwidth. 
+
  * Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
  * Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
  * Flip-chip package design with solder balls on the bottom surface
