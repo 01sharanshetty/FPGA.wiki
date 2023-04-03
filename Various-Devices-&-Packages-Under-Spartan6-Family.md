@@ -339,14 +339,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Pitch (distance between adjacent pins) of 1.0mm
   * Has Package dimensions of 28mm x 28mm.
   * Suitable for applications where higher reliability or higher operating temperatures are required.
-  
   * Offers a more traditional packaging option compared to BGA packages.
-  * Can be easier to solder and assemble than BGA packages, but requires careful attention to thermal management during board layout and design.
-  * Overall, the CPG196 package offers a different set of trade-offs compared to the BGA packages like the FBG900. 
-  * It provides a more traditional packaging option with improved thermal performance, but with a lower maximum number of I/Os compared to some BGA 
-   packages.
-  * It is important to carefully consider the package requirements and design constraints when selecting an FPGA for a given application.
-
+ 
 ## 2. CSG225
 
  * The CSG225 package is another package option for the Xilinx Spartan-6 FPGA family.
