@@ -62,7 +62,7 @@ This will show the Technology Schematic. It looks as follows.
 ![image](https://user-images.githubusercontent.com/107136628/229362231-9e4cabaa-cff9-4ba2-ac36-f3fe64fef7a1.png)
 ![image](https://user-images.githubusercontent.com/107136628/229362242-3f054b2b-0eb3-490d-91ca-2e408f3799ec.png)
 
-Next step is Check Syntax.**Double Click on Check Syntax**.
+Next step is Check Syntax. **Double Click on Check Syntax**.
 
 ![image](https://user-images.githubusercontent.com/107136628/229362315-8a240f8a-6cb5-4ae2-bc51-c05fafff869a.png)
 
@@ -87,7 +87,7 @@ After Behavioral Check Syntax is completed successfully. **Double Click on Simul
 
 ![image](https://user-images.githubusercontent.com/107136628/229363022-c85c8ec6-05b0-4fe1-be8a-e21efe138ce3.png)
 
-This will open up a new window called I-Simulator.
+This will open up a new window called **I-Simulator**.
 
 ![image](https://user-images.githubusercontent.com/107136628/229363100-cd1f52c5-039c-4b75-b611-62b4c6dd346d.png)
 
@@ -100,7 +100,7 @@ Now remove the TestBench file by right clicking on it and then Remove.
 ![image](https://user-images.githubusercontent.com/107136628/229363360-ccf644af-b060-4a58-aee0-5e7561d94274.png)
 
 
-Now add the UCF file.** Project>Add source> select the ucf file.**
+Now add the UCF file. ** Project>Add source> select the ucf file.**
 
 ![ezgif com-resize (5)](https://user-images.githubusercontent.com/107136628/229363840-fea67fe1-89dd-40fd-a77b-715ffd361c4d.gif)
 
@@ -109,15 +109,15 @@ Now add the UCF file.** Project>Add source> select the ucf file.**
 
 ![image](https://user-images.githubusercontent.com/107136628/229363599-b5d35f75-7a5d-4722-81e5-35379ee707b0.png)
 
-Once Implement Design is done** Double click on Generate programming file.**
+Once Implement Design is done **Double click on Generate programming file.**
 
 ![image](https://user-images.githubusercontent.com/107136628/229363943-68f8096c-7374-4b98-b024-eba0e9819c58.png)
 
-Next step is to configure the device.** Expand Configure Target Device** and **double click on Manage Configuration Project (iMPACT).**
+Next step is to configure the device. **Expand Configure Target Device** and **double click on Manage Configuration Project (iMPACT).**
 
 ![image](https://user-images.githubusercontent.com/107136628/229364040-d043053a-1872-4621-87a7-ecd06f3b9543.png)
 
-This will open up a new window called** iMPACT**
+This will open up a new window called **iMPACT**
 
 ![image](https://user-images.githubusercontent.com/107136628/229364079-0ea1253a-3738-4bbb-be4d-df21f1ffcf12.png)
 
@@ -125,7 +125,7 @@ This will open up a new window called** iMPACT**
 
 ![boundaryscan](https://user-images.githubusercontent.com/107136628/229412261-18e8cd9d-045f-47d9-9903-262417fe69b4.jpg)
 
-**Right click and select Initialize Chain**. This can be done using **Ctrl+I** as well.
+**Right click and select Initialize Chain** . This can be done using **Ctrl+I** as well.
 
 ![initiate-chain](https://user-images.githubusercontent.com/107136628/229412694-74d5c520-076a-4139-868e-b566bd79087e.jpg)
 
@@ -141,7 +141,7 @@ Now a new pop up will open named Device Programming Properties. **Click on Ok**.
 
 ![verify](https://user-images.githubusercontent.com/107136628/229414453-c3661667-2925-40fa-8929-44c3d98480b1.jpg)
 
-Once the previous step is done** Right click and select Program**.
+Once the previous step is done **Right click and select Program**.
 
 ![program](https://user-images.githubusercontent.com/107136628/229414673-1578cb94-6dd0-466a-beaa-865de65601b8.jpg)
 
