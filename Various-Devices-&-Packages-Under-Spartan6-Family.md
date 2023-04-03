@@ -427,6 +427,9 @@ Here are some of the key features and dimensions of the FGG484 package:
  * Pitch (distance between adjacent pins) of 1.0mm
  * Has package dimension of 27mm x 27mm.
  * The package provides a high pin count and high I/O bandwidth. 
+ * Suitable for a wide range of applications, including wired and wireless communication, video processing, and embedded processing
+
+
 
  * Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
  * Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
