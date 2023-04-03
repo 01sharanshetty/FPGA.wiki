@@ -404,7 +404,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 * Pitch (distance between center of adjacent pins) of 1.0mm
 * Package Dimensions of 27mm x 27mm
 * The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
-* Used for the XC6SLX45 FPGA
+* Used for the XC6SLX45 FPGA and Spartan-6.
 * The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing.
 
 
