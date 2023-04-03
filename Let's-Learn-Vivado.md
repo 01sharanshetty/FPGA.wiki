@@ -1,8 +1,8 @@
-# What is Vivado?
+## What is Vivado?
 
 Vivado is a powerful and widely used tool for designing, synthesizing, simulating, and implementing digital circuits on FPGA.
 
-#  Advantage: 
+## Advantage: 
 
 *It has System Verilog
 
@@ -59,7 +59,7 @@ Choose the desired file type for your design, such as VHDL or Verilog, and click
 <img src="https://user-images.githubusercontent.com/126846557/228457974-fc5547d5-a711-4b20-b1ef-54e5a49c6c85.png">
 
 12.
-<img src="https://user-images.githubusercontent.com/126846557/228459537-a453c809-dd54-4001-a0e0-83557138aa5f.png">
+<img src="https://user-images.githubusercontent.com/126846557/229416076-c469f506-e7d5-4720-9b42-633a61542877.png">
 
 13.In Vivado, a constraint file (also known as a "XDC file") is a file that contains timing, placement, and routing constraints for a particular FPGA design. These constraints are used to guide the Vivado tools during synthesis, implementation, and bitstream generation to ensure that the design meets timing requirements and is placed and routed optimally.
 
@@ -112,6 +112,8 @@ Simulation Source is where you write testbench.
 
 
 27. We will add testbench file now
+
+<img src="https://user-images.githubusercontent.com/126846557/229416076-c469f506-e7d5-4720-9b42-633a61542877.png">
 <img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
 28.
@@ -120,7 +122,7 @@ Simulation Source is where you write testbench.
 29.
 <img src="https://user-images.githubusercontent.com/126846557/228430556-8304dc66-029b-44e9-b9d6-8c6e032a4730.png">
 
-30.
+30.  Write your testbench here
 <img src="https://user-images.githubusercontent.com/126846557/228509222-20c7debb-4124-4e5e-8d58-c4ae6dbbf2ce.png">
 
 
