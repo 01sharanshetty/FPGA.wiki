@@ -109,7 +109,7 @@ I/O (input/output) pins refer to the physical pins on the device that can be con
 # Clock management
 Clock management in the Spartan-6 FPGA refers to the set of features and resources that are used to manage clock signals in a design.
 
-### Some of the key clock management resources in the Spartan-6 include:
+### Some of the key clock management resources in the Spartan-6
 
 * **Digital Clock Managers (DCMs):** DCMs are used to generate and clean up clock signals. They can be used to adjust the phase and frequency of a clock signal, as well as to multiply or divide its frequency.
 
@@ -118,9 +118,9 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 
 * **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate a wide range of frequencies, and they can be programmed to tolerate variations in temperature, voltage, and other environmental factors.
 
-* Input Delay Blocks (IDELAYs): IDELAYs are used to adjust the phase of incoming clock signals in order to meet timing requirements. They can be used to align multiple clock domains or compensate for skew between different parts of the design.
+* **Input Delay Blocks (IDELAYs):** IDELAYs are used to adjust the phase of incoming clock signals in order to meet timing requirements. They can be used to align multiple clock domains or compensate for skew between different parts of the design.
 
-* Output Delay Blocks (ODELAYs): ODELAYs are used to adjust the phase of outgoing clock signals in order to meet timing requirements. They can be used to align clock signals with data signals or compensate for delay through the design.
+* **Output Delay Blocks (ODELAYs):** ODELAYs are used to adjust the phase of outgoing clock signals in order to meet timing requirements. They can be used to align clock signals with data signals or compensate for delay through the design.
 
 ![image](https://user-images.githubusercontent.com/126483491/229488774-ec7f55fe-2599-4b19-b5ba-4f97415bb237.png)
 
