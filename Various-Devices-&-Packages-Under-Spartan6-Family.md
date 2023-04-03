@@ -366,8 +366,8 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 ## 1. CPG196
 
   * This package has 196-pin ceramic quad flat pack (CQFP) package.
-  * Pitch (distance between adjacent pins) of 1.0mm
-  * Has Package dimensions of 28mm x 28mm.
+  * Pitch (distance between adjacent pins) of 0.5mm
+  * Has Package dimensions of 8x8mm.
   * Suitable for applications where higher reliability or higher operating temperatures are required.
   * Offers a more traditional packaging option compared to BGA packages.
   * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7,Xilinx Zynq-7000,Spartan-6.
