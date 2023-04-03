@@ -71,3 +71,7 @@ FIFO means First In First Out and they are used all over the place in FPGA desig
 * The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
 
 
+#  I/O Pins
+
+I/O (input/output) pins refer to the physical pins on the device that can be configured to either input or output digital signals. These pins are used to interface with external devices and are a critical component in any digital design.
+
