@@ -381,15 +381,12 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 6. FGG484
 
-Here are some of the key features and dimensions of the FGG484 package:
-
-* This surface mountable package has 484 pins arranged in a grid
-* Pitch (distance between center of adjacent pins) of 1.0mm
-* Package Dimensions of 27mm x 27mm
-* The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
-* Used for the XC6SLX45 FPGA
-* The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
-
+* This surface mountable package has 484 pins arranged in a grid.
+* Pitch (distance between center of adjacent pins) of 1.0mm.
+* Package Dimensions of 27mm x 27mm.
+* The FGG484 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, 
+  computing, and video processing.
+*  Commonly used for FPGA families such as Virtex-5,Spartan-3A,Spartan-3AN,Spartan-6.
 
 
 
