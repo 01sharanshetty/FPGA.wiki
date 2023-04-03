@@ -8,6 +8,9 @@ Vivado is a powerful and widely used tool for designing, synthesizing, simulatin
 
 *Automatically checks for the Syntax
 
+<img src="https://user-images.githubusercontent.com/126846557/229414820-c5edcb53-6157-4343-8027-78cc5bb6f913.png">
+
+
 
 Steps:
 
