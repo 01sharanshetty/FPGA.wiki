@@ -24,10 +24,24 @@ The RoHS Directive currently restricts the use of ten substances: lead, cadmium,
 
 The **Pb-free packages include an extra G in the package code**. For example, FTG256 is the Pb-free version of the FT256 package. When referenced together, the G is incorporated as FT(G)256. The **Pb and Pb-free packages are identical in pin-out, size, and thermal characteristics.**
 
+## Packaging used in Spartan 6
+
+* Thin Quad Flat Package
+
+A Thin Quad Flat Package (TQFP) is a type of surface-mount integrated circuit (IC) package with gull wing leads on all four sides of the package body.
+
+<img src="https://user-images.githubusercontent.com/102989131/229574410-c5e42932-ec21-4dc0-a17f-2d9122d9c5a4.png" height=500, width=700>
 
 
+Quad Flat Package (QFP) is a gull wing (L-shaped) package with leads coming out of four sides of the package.
 
+There are various pin pitches such as 1.0mm, 0.8mm, 0.65mm, 0.5mm, 0.4mm, and 0.3mm. Note that as the pin pitch becomes narrower, the lead pins bend more easily.
 
+The number after QFP indicates the number of pins. For example, QFP44 means a 44-pin QFP.
+
+The "package mounting height", "pin pitch", etc. change depending on the English letter in front of the QFP.
+
+For example, "L" means that the package installation height L is "1.20mm < L ≤ 1.70mm". Therefore, "LQFP" with "L" in front of QFP means QFP with a package installation height of "1.20mm < L ≤ 1.70mm".
 
 
 
