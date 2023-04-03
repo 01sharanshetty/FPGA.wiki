@@ -340,6 +340,7 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
   * Has Package dimensions of 28mm x 28mm.
   * Suitable for applications where higher reliability or higher operating temperatures are required.
   * Offers a more traditional packaging option compared to BGA packages.
+  * Commonly used for FPGA families such as the Xilinx Virtex-6, Virtex-7, and Artix-7,Xilinx Zynq-7000.
  
 ## 2. CSG225
 
