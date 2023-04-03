@@ -85,7 +85,7 @@ Clock management in the Spartan-6 FPGA refers to the set of features and resourc
 
 * **Digital Clock Managers (DCMs):** DCMs are used to generate and clean up clock signals. They can be used to adjust the phase and frequency of a clock signal, as well as to multiply or divide its frequency.
 
-![image](https://user-images.githubusercontent.com/126483491/229482567-102fb953-a7e3-43da-833b-1212db25eb33.png)
+![Screenshot 2023-04-03 201603](https://user-images.githubusercontent.com/126483491/229545306-a83418d9-a486-4e8b-a91f-4919f1c920fb.jpg)
 
 
 * **Phase-Locked Loops (PLLs):** PLLs are used to generate stable, high-quality clock signals. They can be used to generate high-frequency clock signals from a lower-frequency input clock.
