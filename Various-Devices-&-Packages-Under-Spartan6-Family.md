@@ -427,8 +427,7 @@ Here are some of the key features and dimensions of the FGG484 package:
 ## 8. FBG900
  * The FBG900 package is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  * Pitch (distance between adjacent pins) of 1.0mm
- * 31 x 31 array of balls
- * 27mm x 27mm body size
+ * Has package dimension of 27mm x 27mm
  * Supports up to 1304 user I/Os and 36 differential pairs, depending on the Spartan-6 device variant used
  * Maximum of 116 user I/Os and 4 differential pairs for some Spartan-6 variants
  * Flip-chip package design with solder balls on the bottom surface
