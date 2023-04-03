@@ -1,4 +1,5 @@
 After successful installation of Xilinx ISE open your terminal and source the settings64.sh file
+
 **source /opt/Xilinx/14.7/ISE_DS/settings64.sh**
 
 This command is followed by ise
