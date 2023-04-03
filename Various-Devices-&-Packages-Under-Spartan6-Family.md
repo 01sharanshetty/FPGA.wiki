@@ -371,15 +371,13 @@ Operating Temperature: The XC6SLX150T FPGA is designed to operate over an indust
 
 ## 5. FTG256
 
-Here are some of the key features and dimensions of the FTG256 package:
-
   * This package has 256 pins arranged in a grid
   * Pitch (distance between center of adjacent pins) of 0.8mm
   * Package dimension of 17mm x 17mm
-  * The FTG256 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
-  * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, computing, and video processing
-  *  When designing with this package, it is important to consider the PCB layout, signal integrity, power distribution, and thermal management to ensure optimal performance and reliability
-  * Used for the XC6SLX25T and XC6SLX45 FPGAs
+  * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, 
+    computing, and video processing
+  * Commonly used for FPGA families such as the Xilinx Virtex-4, Spartan-3,Spartan-6.
+
 
 ## 6. FGG484
 
