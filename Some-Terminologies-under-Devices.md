@@ -34,9 +34,7 @@ can be configured to implement a certain set of functions.
 |1. A configurable logic block (CLB) is a basic building block of an FPGA that can be configured to implement any desired digital logic function.            |1. A logic cell, on the other hand, is a fundamental element within a CLB that performs a specific logic function. |
 |2. A CLB is a larger, more complex structure that typically contains multiple logic cells |2. A logic cell is a basic building block within a CLB|
 
-A configurable logic block (CLB) is a basic building block of an FPGA that can be configured to implement any desired digital logic function. A CLB typically consists of a group of configurable logic cells along with other associated components such as multiplexers and routing resources.
 
-A logic cell, on the other hand, is a fundamental element within a CLB that performs a specific logic function.
 
 # Block RAM
 
