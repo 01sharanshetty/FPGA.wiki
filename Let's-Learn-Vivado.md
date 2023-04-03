@@ -152,19 +152,19 @@ Simulation Source is where you write testbench.
 
 
 ## How to create a block design??
-1.Click on the "Create Block Diagram" button to launch the Block Diagram Editor.
+1. Click on the "Create Block Diagram" button to launch the Block Diagram Editor.
 
 <img src="https://user-images.githubusercontent.com/126846557/229492547-f2b4714a-44f4-4453-93ff-b18450b5bf06.png">
 
-2.Name your design
+2. Name your design
 
 <img src="https://user-images.githubusercontent.com/126846557/229492573-0f7ab4b8-df7f-4bed-8ab6-413c37b3258c.png">
 
-3.To add a block, click on the "+ Module" button and select the desired block from the list.
-
+3. To add a block, click on the "+ Module" button
 <img src="https://user-images.githubusercontent.com/126846557/229492604-4a5e4d1f-23d3-4f0e-96e9-7ba34849cf5c.png">
 
-4.
+4. Select the desired block from the list.
+
 <img src="https://user-images.githubusercontent.com/126846557/229493676-6c28a612-da68-41af-b759-15d5828f863d.png">
 
 5.
