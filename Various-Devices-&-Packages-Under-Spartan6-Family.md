@@ -401,8 +401,6 @@ Here are some of the key features and dimensions of the FTG256 package:
 
 ## 6. FGG484
 
-The FGG484 package is a 484-pin Fine-Pitch Grid Array (FGA) package used for the XC6SLX45 FPGA. It has a 1.0mm pitch, which means that the distance between the center of adjacent pins is 1.0mm.
-
 Here are some of the key features and dimensions of the FGG484 package:
 
 * This surface mountable package has 484 pins arranged in a grid
