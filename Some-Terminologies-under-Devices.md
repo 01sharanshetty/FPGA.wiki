@@ -54,7 +54,6 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 * Block RAMs (or BRAM) stands for Block Random Access Memory
 * Block RAM is a dedicated memory resource that can be used to store large amounts of data inside FPGA
 * Block RAMs can be used in a variety of applications, including as data buffers, lookup tables, and frame buffers. 
-* They offer fast access times and low power consumption, making them a popular choice for many FPGA designs.
 * Usually the bigger and more expensive the FPGA, the more Block RAM it will have on it
 * Each FPGA has a different amount of Block RAM, so depending on our application we may need more or less Block RAM. 
 
