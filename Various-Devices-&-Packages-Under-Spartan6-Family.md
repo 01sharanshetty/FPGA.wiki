@@ -136,6 +136,7 @@ Power Consumption: **0.54W at 100MHz**
  I/Os: **185**
 
 Power consumption :  Static Power **0.5 W at 85°C** , while the dynamic power consumption can range from **0.25 W to 2.5 W** 
+                    Static power - current flows through transistor when there is no current, Dynamic Power - Short Circuit power.
 
 
 Package: The XC6SLX25T FPGA is available in a variety of different packages
