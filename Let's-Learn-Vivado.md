@@ -17,6 +17,11 @@ c)You can create block design
  
  [Click here for tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado#how-to-create-a-block-design)
 
+
+d) This is a new version and some of the device families that are supported by Vivado are Spartan 7,Artix-7,Kintex-7,Virtex-7,UltraScale,Zynq-7000 
+
+e) Vivado supports a variety of System on Chip (SoC) for example Zynq-7000, UltraScale+ MPSoC,Versal ACAP
+
 Steps:
 
 1.First Install vivado.
@@ -147,10 +152,15 @@ Simulation Source is where you write testbench.
 36.
 <img src="https://user-images.githubusercontent.com/126846557/228430538-6b4507a7-f436-421d-974d-b39429824d61.png">
 
-37.
-<img src="https://user-images.githubusercontent.com/126846557/228430532-ba25fc96-bade-42ca-8586-907aec5f192d.png">
+37. Click on drop down and select schematic 
+
+<img src="https://user-images.githubusercontent.com/126846557/229688227-a65efdcb-322c-42e6-991e-42029bf07f35.png">
+
 
 38.
+<img src="https://user-images.githubusercontent.com/126846557/228430532-ba25fc96-bade-42ca-8586-907aec5f192d.png">
+
+39.
 <img src="https://user-images.githubusercontent.com/126846557/228429257-d6297a9f-8f90-4d43-b8c6-3ca97b4775c0.png">
 
 
