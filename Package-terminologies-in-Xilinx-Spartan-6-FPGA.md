@@ -18,6 +18,10 @@ The **Spartan-6 LX** devices are **not pin compatible with** the **Spartan-6 LXT
 ## Pitch in FPGA packaging
 
 Pitch in FPGA packaging refers to the distance between the center of one pin to the center of the adjacent pin. The pitch of an FPGA package determines the size of the package and the number of pins that can be accommodated in a given area. 
+
+<img src="https://user-images.githubusercontent.com/102989131/229869994-9803f35b-3d5c-4524-bcc7-820748f047c3.png" height=200, width=200>
+
+
 The pitch of the package affects the size and number of pins, which in turn affects the performance and functionality of the FPGA.
 
 
