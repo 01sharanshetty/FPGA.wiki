@@ -133,11 +133,8 @@ For example, "L" means that the package installation height L is "1.20mm<L≤1.7
 
 
 
+https://www.xilinx.com/content/dam/xilinx/support/packagefiles/s6packages/6slx9tqg144pkg.txt
 
-
-# Why packages are square shaped for FPGA
-
-The shape of the Spartan-6 FPGA package is determined by the package type, which can be found in the Spartan-6 FPGA Package Device Pinout Files provided by Xilinx. The package for an FPGA is a mechanical perspective, which refers to how it is mounted and connected.
 
 
 
