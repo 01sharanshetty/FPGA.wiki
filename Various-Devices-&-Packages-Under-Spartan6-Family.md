@@ -270,7 +270,7 @@ Maximum Internal Clock Frequency: **500 MHz**
 
 JTAG Ports: It has **1** JTAG Ports.
 
-Configuration Options: There are **3** configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
+Configuration Options: There are **3** configuration mode namely **Master Serial, Slave Serial, SelectMAP, JTAG**. 
 The Master Serial mode is the most commonly used configuration mode, and it allows the FPGA to be configured using a single serial configuration interface. 
 The Slave Serial mode enables multiple FPGAs to be configured in a daisy-chain fashion.
 The SelectMAP mode uses a parallel interface to configure the FPGA.
