@@ -117,37 +117,40 @@ Simulation Source is where you write testbench.
 27. We will add testbench file now
 
 <img src="https://user-images.githubusercontent.com/126846557/229416076-c469f506-e7d5-4720-9b42-633a61542877.png">
-<img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
 28.
-<img src="https://user-images.githubusercontent.com/126846557/228430558-0ffded12-1154-42e9-90c8-8febafce0c2e.png">
+
+<img src="https://user-images.githubusercontent.com/126846557/228430567-bc249ce5-d491-43b4-94a5-a0a28ba1e7ad.png">
 
 29.
+<img src="https://user-images.githubusercontent.com/126846557/228430558-0ffded12-1154-42e9-90c8-8febafce0c2e.png">
+
+30.
 <img src="https://user-images.githubusercontent.com/126846557/228430556-8304dc66-029b-44e9-b9d6-8c6e032a4730.png">
 
-30.  Write your testbench here
+31.  Write your testbench here
 <img src="https://user-images.githubusercontent.com/126846557/228509222-20c7debb-4124-4e5e-8d58-c4ae6dbbf2ce.png">
 
 
-31.
+32.
 <img src="https://user-images.githubusercontent.com/126846557/228430551-cada0451-161c-4e47-8a34-8ad2213c9b93.png">
 
-32.
+33.
 <img src="https://user-images.githubusercontent.com/126846557/228430547-e7c5bdab-0ab8-4d22-85d5-867be4f6bf6c.png">
 
-33.
+34.
 <img src="https://user-images.githubusercontent.com/126846557/228430544-ccfb4628-6b86-4738-b48c-e99d3563661f.png">
 
-34.
+35.
 <img src="https://user-images.githubusercontent.com/126846557/228430540-03f58799-57f6-4b20-a7ee-4f36ec37889d.png">
 
-35.
+36.
 <img src="https://user-images.githubusercontent.com/126846557/228430538-6b4507a7-f436-421d-974d-b39429824d61.png">
 
-36.
+37.
 <img src="https://user-images.githubusercontent.com/126846557/228430532-ba25fc96-bade-42ca-8586-907aec5f192d.png">
 
-37.
+38.
 <img src="https://user-images.githubusercontent.com/126846557/228429257-d6297a9f-8f90-4d43-b8c6-3ca97b4775c0.png">
 
 
@@ -163,11 +166,12 @@ Simulation Source is where you write testbench.
 3. To add a block, click on the "+ Module" button
 <img src="https://user-images.githubusercontent.com/126846557/229492604-4a5e4d1f-23d3-4f0e-96e9-7ba34849cf5c.png">
 
-4. Select the desired block from the list.
+4. Select the desired block from the list. For example we will select Adder/Subtractor
 
 <img src="https://user-images.githubusercontent.com/126846557/229493676-6c28a612-da68-41af-b759-15d5828f863d.png">
 
-5.
+5. If you want to change the input width , click on the block name which is above the block.
+
 <img src="https://user-images.githubusercontent.com/126846557/229493698-683c3f63-8a28-46d4-9229-5830a11b4964.png">
 
 6.
