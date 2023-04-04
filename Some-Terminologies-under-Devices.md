@@ -19,7 +19,7 @@ A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It con
 
 ## Slice
 
-A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a 4-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 4 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible and can be cascaded to create complex logic functions.
+A Slice is a smaller building block of digital logic that is contained within a CLB. It contains a four 6-input Look-Up Table (LUT), which can be programmed to implement any logic function of up to 6 inputs, and a D Flip-Flop (FF), which can be programmed to implement any type of sequential logic. Slices are highly configurable and flexible and can be cascaded to create complex logic functions.
 
 
 Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight flip-flops. 
