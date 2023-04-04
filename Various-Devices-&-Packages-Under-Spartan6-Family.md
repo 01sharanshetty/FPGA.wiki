@@ -36,25 +36,28 @@ The Microprocessor and Memory Chips are VLSI devices.
 | 12. | [XC6SLX150]() |
 | 13. | [XC6SLX150T]() |
 
-## Each letter in the model name represents a specific piece of information about the device:
+ ## Each letter in the model name represents a specific piece of information about the device:
 
-## X: This letter denotes that the device is a Xilinx product.
+ **X**: This letter denotes that the device is a Xilinx product.
 
-## C: This letter represents the generation of the FPGA. In this case, "C" stands for the "6th generation" of Xilinx FPGAs.
+ **C**: This letter represents the generation of the FPGA. In this case, "C" stands for the "6th generation" of Xilinx FPGAs.
 
-## 6: This number represents the family of the device within the 6th generation of Xilinx FPGAs. In this case, it belongs to the Spartan-6 family.
+ **6**: This number represents the family of the device within the 6th generation of Xilinx FPGAs. In this case, it belongs to the Spartan-6 
+ family.
 
-## S: This letter represents the package type for the device. In this case, it is a "thin small-outline package" (TQG144).
+ **S**: This letter represents the package type for the device. In this case, it is a "thin small-outline package" (TQG144).
 
-## LX: This letters represent the device speed grade. In this case, it is a "low-power, high-speed" device.
+ **LX**: This letters represent the device speed grade. In this case, it is a "low-power, high-speed" device.
 
-## Numbers : The number represents the logic capacity of the device.
+ **Numbers** : The number represents the logic capacity of the device.
 
-For example, In XC6SLX4, 4 represent logic cell capacity, in this case it is 4,096.
+ For example, In XC6SLX4, 4 represent logic cell capacity, in this case it is 4,096.
 
+ **T** : T in the model name indicates that it is a "thin" package option.
 
 All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs (Field Programmable Gate Array) 
 
+## NOTE : Numbers specified in the below for each device may vary depending on the specific device variant and the design tools used.
 
 ##  1. XC6SLX4
 
@@ -97,7 +100,7 @@ Power Consumption: **0.54W at 100MHz**
 ## 3. XC6SLX16
 
 
- Logic Cells: **14,579** 
+ Logic Cells: **16,384** 
 
  Block RAM:  **576Kb**
 
@@ -144,7 +147,7 @@ Power Consumption: **0.54W at 100MHz**
 
 ## 5. XC6SLX25T
 
- Logic Cells: **24,576**
+ Logic Cells: **24,640**
 
  Block RAM: **576 KB**
 
@@ -171,7 +174,7 @@ Package: The XC6SLX25T FPGA is available in a variety of different packages
 ## 6. XC6SLX45
 
 
- Logic Cells: **43,661**
+ Logic Cells: **44,160**
 
  Clocks: **6,960**
 
@@ -200,7 +203,7 @@ Package: The XC6SLX25T FPGA is available in a variety of different packages
 ## 7. XC6SLX45T
 
 
-Logic Cells:  **43,661** 
+Logic Cells:  **44,928** 
 
 Block RAM:  **1.1 Mb**
 
