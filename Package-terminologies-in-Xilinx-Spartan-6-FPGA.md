@@ -25,7 +25,18 @@ Pitch in FPGA packaging refers to the distance between the center of one pin to 
 The pitch of the package affects the size and number of pins, which in turn affects the performance and functionality of the FPGA.
 
 
+## Package dimensions
 
+* Package dimension in Spartan-6 FPGA refers to the physical size of the package
+* It determines the amount of space required for the FPGA on the board
+* Package dimensions in Spartan-6 FPGA are typically measured in inches or millimeters
+* The dimensions are usually specified in the datasheets provided by Xilinx and other manufacturers ( for example tqg144 has a dimension of 22mm x 22mm)
+
+## Weight of FPGA package
+
+The weight of the package is an important factor to consider when designing a circuit board, as it affects the overall weight of the board and the components. The weight of the package is typically measured using a precision scale or balance to ensure accuracy.
+
+* The average weight of TQG144 package is about 1.275 g (https://www.xilinx.com/content/dam/xilinx/support/documents/package_specs/pk746_tqg144.pdf)
 
 
 
