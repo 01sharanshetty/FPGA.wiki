@@ -102,3 +102,7 @@ For example, "L" means that the package installation height L is "1.20mm<L≤1.7
   * Pin pitch is 0.5 mm or less
 
   **Therefore, Fine-pitch Quad Flat Package (FQFP) means QFP with a pin pitch of 0.5 mm or less**.
+
+## TQG144 Package—LX4 and LX9 Pinout Diagram
+
+![image](https://user-images.githubusercontent.com/102989131/229852220-694b82b9-263f-4efb-bbe0-e5bc72507c0a.png)
