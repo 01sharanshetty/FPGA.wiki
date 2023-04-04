@@ -36,13 +36,30 @@ The Microprocessor and Memory Chips are VLSI devices.
 | 12. | [XC6SLX150]() |
 | 13. | [XC6SLX150T]() |
 
-All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs. 
+Each letter in the model name represents a specific piece of information about the device:
+
+X: This letter denotes that the device is a Xilinx product.
+
+C: This letter represents the generation of the FPGA. In this case, "C" stands for the "6th generation" of Xilinx FPGAs.
+
+6: This number represents the family of the device within the 6th generation of Xilinx FPGAs. In this case, it belongs to the Spartan-6 family.
+
+S: This letter represents the package type for the device. In this case, it is a "thin small-outline package" (TQG144).
+
+LX: This letters represent the device speed grade. In this case, it is a "low-power, high-speed" device.
+
+Numbers : The number represents the logic capacity of the device.
+
+For example, In XC6SLX4, 4 represent logic cell capacity, in this case it is 4,096.
+
+
+All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs (Field Programmable Gate Array) 
 
 
 ##  1. XC6SLX4
 
 
-Logic Cells: **3840**
+Logic Cells: **4,096**
 
 Block RAM:  **162 Kb**
 
