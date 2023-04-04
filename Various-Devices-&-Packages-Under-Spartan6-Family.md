@@ -36,9 +36,11 @@ In FPGA devices are semiconductor devices that are based around a matrix of conf
 | 12. | [XC6SLX150]() |
 | 13. | [XC6SLX150T]() |
 
+All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs. 
+
+
 ##  1. XC6SLX4
 
-The XC6SLX4 is a member of the Xilinx Spartan-6 family of FPGAs. 
 
 Logic Cells: **3840**
 
@@ -58,7 +60,6 @@ Power Consumption:  **0.34W at 100MHz**
 
 ##  2.XC6SLX9
 
-The XC6SLX9 is a member of the Xilinx Spartan-6 family of FPGAs. 
 
 Logic Cells:  **9,152** 
 
@@ -78,7 +79,6 @@ Power Consumption: **0.54W at 100MHz**
 
 ## 3. XC6SLX16
 
-The XC6SLX16 is a field-programmable gate array (FPGA) from the Spartan-6 family of FPGAs manufactured by Xilinx. 
 
  Logic Cells: **14,579** 
 
@@ -103,9 +103,6 @@ The XC6SLX16 is a field-programmable gate array (FPGA) from the Spartan-6 family
 
 ## 4. XC6SLX25
 
-The XC6SLX25 is a Field Programmable Gate Array (FPGA) device from Xilinx's Spartan-6 family. It is a mid-range FPGA that offers a balance between performance, power consumption, and cost. 
-
-Here are some of the key features of the XC6SLX25 FPGA:
 
  Logic Cells: **24,640**
 
