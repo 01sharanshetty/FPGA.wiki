@@ -121,6 +121,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 9. TQG144
 
+ * **TQG144-Thin Quad Flat Pack with 144 leads**
  * This package refers to quad flat no-lead (QFN) package with 144 pins.
  * Pitch (distance between the centers of adjacent pins) is 0.5mm.
  * The package has a square shape with dimensions of approximately 22mm x 22mm.
