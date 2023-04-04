@@ -99,6 +99,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 7. FGG676
 
+  * **FGG676-Fine-Pitch Ball Grid Array with 676 balls**
   * The FGG676 package has 676 pins which is a grid array package.
   * The pin pitch (distance between adjacent pins) for this package is typically 1.0 mm.
   * Has package dimension of 27mm x 27mm.
