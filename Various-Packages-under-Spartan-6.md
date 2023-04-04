@@ -51,7 +51,8 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
  
 
 ## 3. CSG324
-  
+
+  * **CSG324-Chip-Scale Grid Array with 324 pins**
   * This package has 324 pins arranged in a grid
   * Pitch (distance between adjacent pins) of 0.8mm
   * Has package dimension of 15mm x 15mm
@@ -61,6 +62,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 4. CSG484
 
+  * **CSG484-Chip-Scale Grid Array with 484 pins**
   * This package has 484 pins arranged in a grid
   * Pitch (distance between adjacent pins) of 0.8mm
   * Has package dimension of 19mm x 19mm
