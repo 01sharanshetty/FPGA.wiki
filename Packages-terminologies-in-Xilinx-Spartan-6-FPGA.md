@@ -105,7 +105,49 @@ The "package mounting height", "package material", etc. change depending on the 
 For example, "L" means that the package installation height L is "1.20mm<L≤1.70mm". Therefore, "LQFN" with "L" in front of QFN means QFN with a package installation height of "1.20mm<L≤1.70mm".
 
  
-## types of QFP
+## Types of QFP
+
+**1.** **Thin Quad Flat Package (TQFP)** is a QFP with a package installation height of 1.00mm < T ≤ 1.20mm.
+
+     Thin Quad Flat Package (TQFP) has about 44 to 120 pins and is used for memory components.
+
+     There are various types of Thin Quad Flat Package (TQFP) pin pitch such as 0.8mm, 0.65mm, 0.5mm, 0.4mm, etc.
+
+**2.** **Plastic QFP (P-QFP)** means a QFP whose package material is Plastic
+
+**3.** **Ceramic QFP (C-QFP)** means a QFP whose package material is Ceramic
+
+**4.** **Glass sealed ceramic QFP (G-QFP)** means a QFP whose package material is Glass sealed ceramic
+
+**5.** **BQFP** means QFP with a Bumper
+
+**6.** **GQFP** means QFP with a Guard ring
+
+**7.** The "F" in front of QFP stands for **Fine pitch**
+
+* When the basic package is BGA or LGA (FBGA or FLGA)
+
+  * Pin pitch is 0.8 mm or less
+
+* When the basic package is QFP (FQFP)
+
+  * Pin pitch is 0.5 mm or less
+
+  **Therefore, Fine-pitch Quad Flat Package (FQFP) means QFP with a pin pitch of 0.5 mm or less**.
+
+**8.** **Low-Profile Quad Flat Package (LQFP)** is a QFP with a package installation height of 1.20mm < L ≤ 1.70mm
+
+**9.** **Very thin Quad Flat Package (VQFP)** is a QFP with a package installation height of 0.80mm < V ≤ 1.00mm
+
+**10.** **Very-Very thin Quad Flat Package (WQFP)** is a QFP with a package installation height of 0.65mm < W ≤ 0.80mm
+
+**11.** **HQFP means a "QFP with Heat sink**. A heat-dissipating surface called a thermal pad is provided on the board mounting side surface
+
+**12.** **HLQFP means a LQFP with Heat sink**. A heat-dissipating surface called a thermal pad is provided on the board mounting side surface
+
+**13.** **HTQFP means a TQFP with Heat sink**. A heat-dissipating surface called a thermal pad is provided on the board mounting side surface
+
+
 
 ## why packages are square shaped
 
