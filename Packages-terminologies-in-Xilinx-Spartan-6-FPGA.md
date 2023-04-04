@@ -135,7 +135,7 @@ For example, "L" means that the package installation height L is "1.20mm<L≤1.7
 
 https://www.xilinx.com/content/dam/xilinx/support/packagefiles/s6packages/6slx9tqg144pkg.txt
 
-
+[Spartan 6 FPGA package device pinout files](https://www.xilinx.com/support/package-pinout-files/spartan-6-pkgs.html)
 
 
 
