@@ -18,7 +18,7 @@ To close Project in the toolbar go to **File>Close Project**.
 ![ezgif com-resize (1)](https://user-images.githubusercontent.com/107136628/229355510-ab6fc339-fd6e-4fd7-9318-f8be9ea30a24.gif)
 
 Let us now start by Creating a new Project!
-Go to File>New Project.
+Go to **File>New Project**.
 A new window will open fill in the name of the project and select the desired location. Under top level source type select HDL.
 Next project settings will open up, select the following settings for it.
 
