@@ -26,6 +26,20 @@ The **Pb-free packages include an extra G in the package code**. For example, FT
 
 # Packaging used in Spartan 6
 
+|Sl No|Package Type|
+|-----|------|
+|1|[Quad flat package (QFP)]()|
+|2|Chip scale BGA package|
+|3|Fine-Pitch Thin BGA package (FTBGA)|
+|4|Flip-Chip Ball Grid Array (FCBGA)|
+
+
+
+
+
+
+
+
 ## Quad Flat Package
 
 <img src="https://user-images.githubusercontent.com/102989131/229574410-c5e42932-ec21-4dc0-a17f-2d9122d9c5a4.png" height=500, width=700>
