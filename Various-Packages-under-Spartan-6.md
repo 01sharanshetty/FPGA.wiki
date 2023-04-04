@@ -83,7 +83,8 @@ Here are some of the key features and dimensions of the FGG484 package:
 * This surface mountable package has 484 pins arranged in a grid
 * Pitch (distance between center of adjacent pins) of 1.0mm
 * Package Dimensions of 23mm x 23mm
-* The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous substances that could harm the environment or human health
+* The FGG484 package is compliant with the RoHS (Restriction of Hazardous Substances) directive, which means that it does not contain any hazardous 
+  substances that could harm the environment or human health
 * Used for the XC6SLX45 FPGA and Spartan-6.
 * The high pin count of the FGG484 package allows for a large number of I/Os and provides designers with the flexibility to implement a wide range of 
   designs.
