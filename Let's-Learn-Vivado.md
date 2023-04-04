@@ -174,13 +174,16 @@ Simulation Source is where you write testbench.
 
 <img src="https://user-images.githubusercontent.com/126846557/229493698-683c3f63-8a28-46d4-9229-5830a11b4964.png">
 
-6.
+6. To change the input type and input width press Manual (it will shift from auto to manual) you can set the input width of your choice.   
+
 <img src="https://user-images.githubusercontent.com/126846557/229494064-5352f0db-e527-4d96-9da3-d53ab790628d.png">
 
-7.
+7. We will be adding unsigned numbers(you can add signed numbers as well).
+
 <img src="https://user-images.githubusercontent.com/126846557/229494074-6b61e666-2a37-4353-ae48-5bf39c4b8e7d.png">
 
-8.
+8. Here we have taken 32 bit input 
+
 <img src="https://user-images.githubusercontent.com/126846557/229494077-563f3689-fb49-4cb2-9912-9198ef1c3996.png">
 
 9.
