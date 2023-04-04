@@ -59,10 +59,16 @@ All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs (F
 
 ## NOTE : Numbers specified in the below for each device may vary depending on the specific device variant and the design tools used.
 
+![Capture q](https://user-images.githubusercontent.com/109358747/229882844-3802179b-a940-4c6a-8eaa-33cf9dbddf8f.JPG)
+
+
+
+
+
 ##  1. XC6SLX4
 
 
-Logic Cells: **4,096**
+Logic Cells: **3,840**
 
 Block RAM:  **162 Kb**
 
@@ -100,7 +106,7 @@ Power Consumption: **0.54W at 100MHz**
 ## 3. XC6SLX16
 
 
- Logic Cells: **16,384** 
+ Logic Cells: **14,579** 
 
  Block RAM:  **576Kb**
 
@@ -110,7 +116,7 @@ Power Consumption: **0.54W at 100MHz**
 
  Clock Management: **Phase-locked loops (PLLs) and digital clock managers (DCMs)** 
 
- onfiguration: **serial configuration interface (SPI)**
+ Configuration: **serial configuration interface (SPI)**
 
  Power:  **1.8W**
 
@@ -124,7 +130,7 @@ Power Consumption: **0.54W at 100MHz**
 ## 4. XC6SLX25
 
 
- Logic Cells: **24,640**
+ Logic Cells: **24,051**
 
  Block RAM: **360Kb**
 
@@ -147,7 +153,7 @@ Power Consumption: **0.54W at 100MHz**
 
 ## 5. XC6SLX25T
 
- Logic Cells: **24,640**
+ Logic Cells: **24,051**
 
  Block RAM: **576 KB**
 
@@ -174,7 +180,7 @@ Package: The XC6SLX25T FPGA is available in a variety of different packages
 ## 6. XC6SLX45
 
 
- Logic Cells: **44,160**
+ Logic Cells: **43,661**
 
  Clocks: **6,960**
 
@@ -203,7 +209,7 @@ Package: The XC6SLX25T FPGA is available in a variety of different packages
 ## 7. XC6SLX45T
 
 
-Logic Cells:  **44,928** 
+Logic Cells:  **43,661`** 
 
 Block RAM:  **1.1 Mb**
 
@@ -218,7 +224,7 @@ Package: **Plastic ball grid array (PBGA) package**
 
 ## 8. XC6SLX75
 
-Logic Cells:  **74,880**
+Logic Cells:  **74,637**
 
 Block RAM :   **1.8 Mb** 
 
@@ -235,7 +241,7 @@ Package: **Flip-chip ball grid array (FCBGA) package**
 
 
 
-**Logic Cells**: 74,880 
+**Logic Cells**: 74,637
 
 **Block RAM:** 1.8 Mb
 
