@@ -9,7 +9,7 @@ There are three basic building blocks of digital logic:
 
 ## CLB (Configurable Logic Block) 
 
-A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It contains multiple Slices, along with other components such as Carry Logic and Block RAM. A CLB can implement more complex and larger functions than a Slice or Logic Cell.
+A CLB is the largest building block of digital logic in a Spartan-6 FPGA. It contains multiple Slices, along with other components such as Carry Logic. A CLB can implement more complex and larger functions than a Slice or Logic Cell.
 
 * Each CLB has 2 slices
 * These two slices do not have direct connections to each other, and each slice is organized as a column
