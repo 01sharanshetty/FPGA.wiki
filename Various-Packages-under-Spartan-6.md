@@ -31,6 +31,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 1. CPG196
 
+  * **CPG196-Ceramic Pin Grid Array with 196 pins.**
   * This package has 196-pin ceramic quad flat pack (CQFP) package.
   * Pitch (distance between adjacent pins) of 0.5mm
   * Has Package dimensions of 8x8mm.
