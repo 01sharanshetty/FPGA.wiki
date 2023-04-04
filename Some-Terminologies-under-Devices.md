@@ -62,10 +62,13 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 # DSP48 (Digital Signal Processing 48-bit)
 
 * DSP48 (Digital Signal Processing 48-bit) is a dedicated hardware block in Xilinx Spartan-6 FPGAs that is optimized for implementing digital signal processing functions. 
-* It consists of two 25-bit multipliers, an adder/subtractor, and a 48-bit accumulator, as well as a range of other supporting features.
+* It consists of 25-bit multipliers, an adder/subtractor, and a 48-bit accumulator, as well as a range of other supporting features.
 * DSP48 blocks can be used to implement a wide range of digital signal processing functions, including finite impulse response (FIR) filters, infinite impulse response (IIR) filters, fast Fourier transforms (FFT), etc.
 * One of the key advantages of using DSP48 blocks in Spartan-6 FPGAs is their performance and efficiency.  
 * The number of DSP slices available in an FPGA varies depending on the specific device, and the number of slices required for a particular application will depend on the complexity of the processing required.
+
+![image](https://user-images.githubusercontent.com/126483491/229662945-f6a0da97-586a-4a03-8e3e-746dc1c2d7b8.png)
+
 
 
 #  I/O Blocks
