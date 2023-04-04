@@ -120,7 +120,7 @@ Here are some of the key features of the XC6SLX25 FPGA:
 
  Configuration: **JTAG, SPI, and BPI**
 
- Power Consumption: ** 1.3 W at 100 MHz**
+ Power Consumption: **1.3 W at 100 MHz**
 
 |**Packages under XC6SLX25** |
 |--------|
@@ -130,13 +130,13 @@ Here are some of the key features of the XC6SLX25 FPGA:
 
 ## 5. XC6SLX25T
 
- Logic Cells: 24,576
+ Logic Cells: **24,576**
 
- Block RAM: 576 KB
+ Block RAM: **576 KB**
 
- DSP Slices: 20
+ DSP Slices: **20**
 
- I/Os: 185
+ I/Os: **185**
 
 Power consumption :  Static Power **0.5 W at 85°C** , while the dynamic power consumption can range from **0.25 W to 2.5 W** 
 
@@ -257,28 +257,27 @@ Package: **Flip-chip ball grid array (FCBGA) package**
 ## 11. XC6SLX100T
 
 
-**Logic Cells:** 101,261
+Logic Cells: **101,261**
 
-**Block RAM:** 4,860 Kb. 
+Block RAM: **4,860 Kb**. 
 
-**DSP Slices:** 180
+DSP Slices: **180**
 
-**I/O Pins:**  316 
+I/O Pins:  **316** 
 
 
+Clock Management Tiles (CMTs): There are **4** CMTs. The CMTs are used to generate and distribute clock signals throughout the device.
 
-**Clock Management Tiles (CMTs):** There are **4** CMTs. The CMTs are used to generate and distribute clock signals throughout the device.
+Maximum Internal Clock Frequency: **500 MHz**
 
-**Maximum Internal Clock Frequency:** 500 MHz
+JTAG Ports: It has **1** JTAG Ports.
 
-**JTAG Ports:** It has 1 JTAG Ports.
-
-**Configuration Options:** There are **3** configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
+Configuration Options: There are **3** configuration mode namely Master Serial, Slave Serial, SelectMAP, JTAG. 
 The Master Serial mode is the most commonly used configuration mode, and it allows the FPGA to be configured using a single serial configuration interface. 
 The Slave Serial mode enables multiple FPGAs to be configured in a daisy-chain fashion.
 The SelectMAP mode uses a parallel interface to configure the FPGA.
 
-**Package:** There are 676 Pin, Flip-chip BGA (27x27 mm). 
+Package:  **Flip-chip BGA** (27x27 mm). 
 Flip chip packaging is a type of semiconductor packaging in which the semiconductor die is mounted face-down (i.e., flipped) onto the packaging substrate.
 
 
@@ -305,19 +304,19 @@ Power Consumption: **1.1W** at 100MHz
 ## 13. XC6SLX150T
 
 
-**Logic Cells:**  **147,443**
+Logic Cells:  **147,443**
  
-**Block RAM:** **8.18 Mb** 
+Block RAM: **8.18 Mb** 
 
-**DSP Slices:** **360 DSP slices**
+DSP Slices: **360 DSP slices**
 
-**I/O Pins:** **622 I/O pins**
+I/O Pins: **622 I/O pins**
 
-**Clock Management:** **PLLs and DCMs**
+Clock Management: **PLLs and DCMs**
 
-**Configuration:** JTAG, SPI, and BPI flash
+Configuration: **JTAG, SPI, and BPI flash**
 
 Operating Temperature: **-40°C to 100°C**
 
-**Power Consumption:** **1.1W** 
+Power Consumption: **1.1W** 
 
