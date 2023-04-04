@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/109358747/229494026-f7ef8461-0889-43cb-b59f-c353c02813ef.png)
 
 
-
+Packaging is a key tool in FPGA that provides the boundaries between **Synthesis, Technology, Mapping and Placement.**
   FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
  
 
