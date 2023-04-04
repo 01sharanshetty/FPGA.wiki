@@ -1,6 +1,6 @@
 # Introduction
 
-### What are packages in FPGA?
+## What are packages in FPGA?
 FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e, the packaging of the FPGA.
 
 Spartan-6 devices are offered in low-cost, space-saving packages that are optimally
@@ -15,7 +15,17 @@ All of the **Spartan-6 LXT** devices supported in a particular package are **pin
 The **Spartan-6 LX** devices are **not pin compatible with** the **Spartan-6 LXT** devices.
 
 
-# Pb-free Packaging
+## Pitch in FPGA packaging
+
+Pitch in FPGA packaging refers to the distance between the center of one pin to the center of the adjacent pin. The pitch of an FPGA package determines the size of the package and the number of pins that can be accommodated in a given area. 
+The pitch of the package affects the size and number of pins, which in turn affects the performance and functionality of the FPGA.
+
+
+
+
+
+
+## Pb-free Packaging
 Xilinx offers lead-free devices (Pb-free) that comply with the European Union’s RoHS directive.
 
 The goal of RoHS (Reduction of Hazardous Substances) is to reduce the environmental effect and health impact of electronics. The legislation's primary purpose is to make electronics manufacturing safer at every stage of an electronic device's life cycle.
