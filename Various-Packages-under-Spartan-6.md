@@ -41,7 +41,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
  
 ## 2. CSG225
 
- * ** CSG225-Chip-Scale Grid Array with 225 pins**
+ * **CSG225-Chip-Scale Grid Array with 225 pins**
  * The CSG225 package has 225-pin ceramic ball grid array (CBGA) package.
  * Pitch (distance between adjacent pins) of 0.8mm
  * Package dimensions of 13mm x 13mm.
