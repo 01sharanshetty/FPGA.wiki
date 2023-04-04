@@ -109,6 +109,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 8. FBG900
 
+ * **FBG900-Fine-Pitch Ball Grid Array with 900 balls**
  * The FBG900 package has 900 pins which is a ball grid array (BGA) package used with the Xilinx Spartan-6 FPGA family.
  * Pitch (distance between adjacent pins) of 1.0mm
  * Has package dimension of 31mm x 31mm.
