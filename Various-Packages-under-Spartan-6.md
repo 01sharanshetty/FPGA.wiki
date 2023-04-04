@@ -7,7 +7,7 @@
 
 
   FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e. the packaging of the FPGA. 
-  The PCB footprint of FPGA package is a 2D rendering of the surface where FPGA comes in contact with the PCB.
+ 
 
 ![image](https://user-images.githubusercontent.com/109358747/229493237-82b7accb-e9bf-4965-ba5a-640fc673e588.png)
 
