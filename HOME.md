@@ -7,6 +7,6 @@
 | 4. | [Decoding Device name](https://github.com/01sharanshetty/FPGA/wiki/Decoding-Device-name)|
 | 5. | [Various Devices Under Spartan 6](https://github.com/01sharanshetty/FPGA/wiki/Various-Devices-&-Packages-Under-Spartan6-Family)      |
 | 6. | [Packages terminologies in Spartan 6](https://github.com/01sharanshetty/FPGA/wiki/Packages-terminologies-in-Xilinx-Spartan-6-FPGA)      |
-| 7. |       |
+| 7. | [Various Packages under Spartan 6](https://github.com/01sharanshetty/FPGA/wiki/Various-Packages-under-Spartan-6)|
 | 8. | [Vivado DS Tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado)|
 
