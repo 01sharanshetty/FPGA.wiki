@@ -83,7 +83,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 6. FGG484
 
-*** FGG484-Fine-Pitch Ball Grid Array with 484 balls**
+* **FGG484-Fine-Pitch Ball Grid Array with 484 balls**
 * This surface mountable package has 484 pins arranged in a grid
 * Pitch (distance between center of adjacent pins) of 1.0mm
 * Package Dimensions of 23mm x 23mm
