@@ -38,7 +38,7 @@ Each slice in Spartan-6 consists of four 6-input Look-Up Tables (LUTs) and eight
 
 ## Logic cells
 
-A Logic Cell is a basic building block of digital logic that can be implemented using a variety of technologies, including LUTs, Multiplexers, Flip-Flops, and other components. Logic Cells can be used to implement a wide range of digital functions, including combinatorial and sequential logic. In Spartan-6 FPGAs, Logic Cells are typically used to implement small and simple functions
+A Logic Cell is a basic building block of digital logic that can be implemented using a variety of technologies, including LUTs, Multiplexers, Flip-Flops, and other components. Logic Cells can be used to implement a wide range of digital functions, including combinational and sequential logic. In Spartan-6 FPGAs, Logic Cells are typically used to implement small and simple functions
 
 
 ![image](https://user-images.githubusercontent.com/126483491/228763693-46479ac1-7e68-49e3-be3d-8e0ab8254e8f.png)
