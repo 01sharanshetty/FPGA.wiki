@@ -72,6 +72,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 5. FTG256
 
+  * **FTG256-Fine-Pitch Thin Grid Array with 256 pins**.
   * This package has 256 pins arranged in a grid
   * Pitch (distance between center of adjacent pins) of 1.0mm
   * Package dimension of 17mm x 17mm
@@ -82,8 +83,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
 ## 6. FGG484
 
-Here are some of the key features and dimensions of the FGG484 package:
-
+*** FGG484-Fine-Pitch Ball Grid Array with 484 balls**
 * This surface mountable package has 484 pins arranged in a grid
 * Pitch (distance between center of adjacent pins) of 1.0mm
 * Package Dimensions of 23mm x 23mm
