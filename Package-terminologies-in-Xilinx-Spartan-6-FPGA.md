@@ -3,11 +3,6 @@
 ## What are packages in FPGA?
 FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e, the packaging of the FPGA.
 
-Spartan-6 devices are offered in low-cost, space-saving packages that are optimally
-designed for the maximum number of user I/Os. Package inductance is minimized as a
-result of optimal placement and even distribution as well as an increased number of Power
-and GND pins.
-
 All of the **Spartan-6 LX** devices supported in a particular package are **pinout compatible**.
 
 All of the **Spartan-6 LXT** devices supported in a particular package are **pinout compatible**.
