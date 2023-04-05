@@ -78,7 +78,7 @@ The main differences between CLBs, Slices, and Logic Cells in Spartan-6 FPGAs ar
 
 * I/O Blocks (IOBs) are a type of programmable logic block that handles input and output operations. 
 * They provide the interface between the programmable logic and the package pins, allowing the FPGA to communicate with the outside world.
-* These pins are used to provide input/output (I/O) functionality for the FPGA, allowing it to interact with other digital devices, sensors, or actuators.
+* These pins are used to provide input/output (I/O) functionality for the FPGA, allowing it to interact with other digital devices or sensors.
 * Each Spartan-6 device contains either four or six I/O banks depending on device size and
 package
 
