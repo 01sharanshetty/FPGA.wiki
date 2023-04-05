@@ -3,12 +3,6 @@
 ## What are packages in FPGA?
 FPGA Package refers to how the FPGA pins are brought outside the FPGA, i.e, the packaging of the FPGA.
 
-All of the **Spartan-6 LX** devices supported in a particular package are **pinout compatible**.
-
-All of the **Spartan-6 LXT** devices supported in a particular package are **pinout compatible**.
-
-The **Spartan-6 LX** devices are **not pin compatible with** the **Spartan-6 LXT** devices.
-
 
 ## Pitch in FPGA packaging
 
