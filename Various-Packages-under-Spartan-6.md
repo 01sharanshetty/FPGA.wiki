@@ -143,7 +143,8 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
  * This package refers to quad flat no-lead (QFN) package with 144 pins.
  * A cross-section of a QFN package would typically show the semiconductor chip inside the package, with wire bonds connecting the chip to the pads on 
    the bottom of the package. 
- * The package itself may consist of a plastic or ceramic material, with a thin metal layer on the bottom to provide electrical connectivity.
+ * The cross-section may also show a layer of solder paste between the pads on the bottom of the package and the PCB, which is melted during the 
+  soldering process to create a permanent connection.
  * Pitch (distance between the centers of adjacent pins) is 0.5mm.
  * The package has a square shape with dimensions of approximately 22mm x 22mm.
  * It is often used for small to large sized devices.
