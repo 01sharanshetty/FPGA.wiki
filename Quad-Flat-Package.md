@@ -59,9 +59,7 @@ Also, the "package material" is changed by adding an English letter in front of 
 
 3. **G-QFJ** (Glass sealed ceramic QFJ) means a QFJ whose **package material is Glass sealed ceramic**
 
-4. **PLCC** (Plastic Lead Chip Carrier) is a QFJ whose package material is plastic and corresponds to P-QFJ in JEITA package code
-
-5. **CLCC** (Ceramic Lead Chip Carrier)  is a J-leaded package with package leads coming out of the four sides of the package.
+4. **CLCC** (Ceramic Lead Chip Carrier)  is a J-leaded package with package leads coming out of the four sides of the package.
 
 
 ### Electrode pad: Quad Flat Non-leaded package (QFN)
