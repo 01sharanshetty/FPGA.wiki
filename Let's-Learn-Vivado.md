@@ -163,6 +163,9 @@ Simulation Source is where you write testbench.
 39.
 <img src="https://user-images.githubusercontent.com/126846557/228429257-d6297a9f-8f90-4d43-b8c6-3ca97b4775c0.png">
 
+### Reference:
+
+https://www.youtube.com/watch?v=bw7umthnRYw
 
 ## How to create a block design??
 1. Click on the "Create Block Diagram" button to launch the Block Diagram Editor.
