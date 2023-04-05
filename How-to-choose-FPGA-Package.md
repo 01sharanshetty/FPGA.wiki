@@ -6,10 +6,10 @@
 
 ![image](https://user-images.githubusercontent.com/102989131/230152471-723656f2-6385-4bc1-a9b3-15ca4b6809ed.png)
 
-### IO Count
+### I/O Count
 
 This basically means how many pins are required to connect from the FPGA to the external world.
-It’s always a good idea to add a few extra IOs to the list to ensure having spare IOs in case there is a need to make design changes if the future.
+It’s always a good idea to add a few extra I/Os to the list to ensure having spare I/Os in case there is a need to make design changes if the future.
 
 **For TQG144 package the maximum user I/O is 102.**
 
@@ -27,3 +27,27 @@ An FPGA speed grade is a maximum frequency at which a flip flop can run. For exa
 The speed grade influences various timing parameters in the FPGA, including LUT, I/O, and other parameters.
 
 ### Operating Temperature
+
+For most of the FPGA designs, this is not a problem. But if the work is in space, automotive or defense industry, this is a major issue. Taking FPGA to extreme operating temperatures means that FPGA vendor has been testing the FPGA and can guarantee it meets this extended requirements.
+For that reason, the FPGA that are used in extended temperature  conditions may expect a cost increase.
+
+### Cost
+
+The cost of an FPGA is an important factor to consider when selecting an FPGA package. However, the cost of an FPGA can increase with additional features. For example, the Spartan-7 series is very similar to the Artix-7 with the exception that there are no transceivers in Spartan-7, which makes it less expensive.
+
+### Vendors
+
+There are four main vendors. The two large vendors: [Xilinx](https://www.xilinx.com/) and [Altera](https://www.intel.com/content/www/us/en/products/programmable.html) (Intel). And two medium sized vendors: [Lattice Semiconductor](http://www.latticesemi.com/)  and [Microsemi](https://www.microsemi.com/product-directory/1636-fpga-soc). There offering is similar but there are small difference.
+
+If the FPGA product offering from various vendors is observed closely then you will see that some vendors have more clock signals or special blocks that could give you an edge, or some FPGA are more geared for high speed interface, etc.
+
+### Other factors to consider when selecting an FPGA package include 
+* density 
+* power dissipation and rails
+* package size
+* peripherals
+* expansion connectors
+* memory interfaces
+* ease of use
+* time to market
+* customization options more
