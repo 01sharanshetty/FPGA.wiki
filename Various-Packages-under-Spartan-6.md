@@ -136,6 +136,10 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
 
  ![image](https://user-images.githubusercontent.com/126642704/230130434-b8b01954-9a33-4f8e-bd9b-cdaf2632afe2.png)
 
+ * **cross sectional view of QFN Package**
+
+ ![image](https://user-images.githubusercontent.com/126642704/230132042-787171a2-cb34-4f49-a0f5-ebc76bac5777.png)
+
  * This package refers to quad flat no-lead (QFN) package with 144 pins.
  * Pitch (distance between the centers of adjacent pins) is 0.5mm.
  * The package has a square shape with dimensions of approximately 22mm x 22mm.
