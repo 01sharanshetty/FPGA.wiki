@@ -133,6 +133,7 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
  * **TQG144-Thin Quad Flat Pack with 144 leads**
 
  * **QFN Package **
+
  ![image](https://user-images.githubusercontent.com/126642704/230130434-b8b01954-9a33-4f8e-bd9b-cdaf2632afe2.png)
 
  * This package refers to quad flat no-lead (QFN) package with 144 pins.
