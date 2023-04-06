@@ -7,10 +7,13 @@
 ![image](https://user-images.githubusercontent.com/109358747/229487805-2e3dceed-7adb-432e-aee5-73080dc095e3.png)
 
 
-The Microprocessor and Memory Chips are VLSI devices.
+Devices refer to the individual FPGA chips themselves, such as the Spartan-6 FPGA chip that you mentioned. These chips contain a large number of programmable logic elements, memory blocks, digital signal processing (DSP) slices, and other configurable components that can be programmed to implement a wide range of digital logic functions.
  
   ![image](https://user-images.githubusercontent.com/109358747/229489446-651660ae-b399-478a-966c-3fbfe9ad3594.png)
 
+## Where do I find Devices and other Architecture in Xilinx?
+
+![drf](https://user-images.githubusercontent.com/109358747/230262064-ffedf171-2b06-43e5-a97b-6405621a61e0.JPG)
 
 
 
@@ -62,8 +65,19 @@ All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs (F
 ![Capture q](https://user-images.githubusercontent.com/109358747/229882844-3802179b-a940-4c6a-8eaa-33cf9dbddf8f.JPG)
 
 
+1) Logic Cells --> Used for general-purpose logic functions.
 
+2) Block RAM ---> used for on-chip storage.
 
+3)DSP Slices ---> They are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
+
+4) I/O Pins --->  used for interfacing with external devices.
+
+5) Clock Management ---> Clock management resources, including PLLs and DCMs, which can be used to generate and distribute clocks within the FPGA.
+
+6) Configuration ---> They can be configured using a range of methods, including JTAG, SPI, and BPI flash. Operating Temperature: The XC6SLX150 FPGA is designed to operate over a temperature range making suitable for use in high-temperature environments.
+
+7) Power Consumption ---> Actual power consumption will depend on the specific application and configuration of the FPGA.
 
 ##  1. XC6SLX4
 
