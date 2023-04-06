@@ -17,6 +17,8 @@ Devices refer to the individual FPGA chips themselves, such as the Spartan-6 FPG
 
 
 
+Inside ISE, go to 
+Tools --> Planahead --> Floorplanning
 
 
 
