@@ -11,7 +11,7 @@ Devices refer to the individual FPGA chips themselves, such as the Spartan-6 FPG
  
   ![image](https://user-images.githubusercontent.com/109358747/229489446-651660ae-b399-478a-966c-3fbfe9ad3594.png)
 
-## Where do I find Devices and other Architecture in Xilinx?
+## Where do I find Devices and other Architecture in Xilinx ISE?
 
 ![drf](https://user-images.githubusercontent.com/109358747/230262064-ffedf171-2b06-43e5-a97b-6405621a61e0.JPG)
 
