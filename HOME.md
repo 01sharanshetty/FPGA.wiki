@@ -10,4 +10,4 @@
 | 7. | [Packages terminologies in Spartan 6](https://github.com/01sharanshetty/FPGA/wiki/Package-terminologies-in-Xilinx-Spartan-6-FPGA)      |
 | 8. | [Various Packages under Spartan 6](https://github.com/01sharanshetty/FPGA/wiki/Various-Packages-under-Spartan-6)|
 | 9. | [Vivado DS Tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado)|
-
+| 10. | [Phase Locked Loop](| 9. | [Vivado DS Tutorials](https://github.com/01sharanshetty/FPGA/wiki/Let's-Learn-Vivado)|)|
