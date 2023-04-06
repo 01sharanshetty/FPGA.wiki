@@ -69,7 +69,7 @@ All 13 the devices here are a members of the Xilinx Sparton-6 family of FPGAs (F
 
 2) Block RAM ---> used for on-chip storage.
 
-3)DSP Slices ---> They are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
+3) DSP Slices ---> They are specialized resources for performing digital signal processing operations such as multiply-accumulate and filtering.
 
 4) I/O Pins --->  used for interfacing with external devices.
 
