@@ -85,8 +85,8 @@ Packaging is a key tool in FPGA that provides the boundaries between **Synthesis
   * This package has 256 pins arranged in a grid
   * Pitch (distance between center of adjacent pins) of 1.0mm
   * Package dimension of 17mm x 17mm
-  * The FTG256 package is widely used in various applications that require high pin count and small form factor, such as communications, networking, 
-    computing, and video processing
+  * The FTG256 package is widely used in various applications that provides balance in pin count and small form factor, such as communications, 
+    networking, computing, and video processing.
   * Commonly used for FPGA families such as the Xilinx Virtex-4, Spartan-3,Spartan-6.
 
 
